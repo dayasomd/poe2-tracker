@@ -37,8 +37,11 @@ if (!app.requestSingleInstanceLock()) {
     load();
 
     // Links to websites open in your normal browser.
-    win.webContents.setWindowOpenHandler(({ url }) => { shell.openExternal(url); return { action: 'deny' }; });
-    win.webContents.on('will-navigate', (e, url) => { if (!url.startsWith(tracker.url)) { e.preventDefault(); shell.openExternal(url); } });
+    // Only https web pages are handed to the browser; anything else (file:, custom protocols) is ignored.
+    const openWeb = url => { try { if (new URL(url).protocol === 'https:') shell.openExternal(url); } catch { /* not a URL */ } };
+    const ownOrigin = new URL(tracker.url).origin;
+    win.webContents.setWindowOpenHandler(({ url }) => { openWeb(url); return { action: 'deny' }; });
+    win.webContents.on('will-navigate', (e, url) => { let o = ''; try { o = new URL(url).origin; } catch { /* bad URL */ } if (o !== ownOrigin) { e.preventDefault(); openWeb(url); } });
 
     win.on('close', () => {
       const p = readPrefs();

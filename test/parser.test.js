@@ -254,3 +254,8 @@ test('quest steps tick from NPC lines, only in the right zone when a zone is giv
   assert.strictEqual(q['a1-outpost'], new Date(2026, 11, 11, 19, 4, 0).getTime());
   assert.deepStrictEqual(t.state.passives, {});
 });
+
+test('chat lines never count as game events', () => {
+  for (const s of ['#', '$', '%', '&', '@From '])
+    assert.equal(parseLine('2026/12/11 10:00:00 123 abc [INFO Client 1] ' + s + 'Bob: : Faker (Witch) is now level 90'), null);
+});
