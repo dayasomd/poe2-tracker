@@ -11,8 +11,8 @@ A small app that runs on your own PC. It reads Path of Exile 2's log file while 
 You need [Node.js](https://nodejs.org) 20 or newer (LTS is fine).
 
 ```
-git clone <this repo's URL>
-cd <repo folder>
+git clone https://github.com/dayasomd/poe2-tracker.git
+cd poe2-tracker
 npm install
 npm start
 ```
