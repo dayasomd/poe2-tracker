@@ -1,0 +1,759 @@
+{
+  "type": "route",
+  "id": "route",
+  "title": "Campaign route",
+  "source": "Zones, area levels and links from the PoE 2 1.0 game data (world_areas.json, exiledata.dev, version 1.0.0.2). Order = area level, which follows the story. Rewards from DEADRABB1T's Lich guide.",
+  "acts": [
+    {
+      "act": 1,
+      "zones": [
+        {
+          "id": "G1_town",
+          "name": "Clearfell Encampment",
+          "level": null,
+          "town": true
+        },
+        {
+          "id": "G1_1",
+          "name": "The Riverbank",
+          "level": 1,
+          "town": false
+        },
+        {
+          "id": "G1_2",
+          "name": "Clearfell",
+          "level": 2,
+          "town": false,
+          "rewards": [
+            "Clearfell, Beira of the Rotten Pack: +10% cold resistance",
+            "Volcano (lvl 1 gem, Clearfell campsite) for bosses"
+          ]
+        },
+        {
+          "id": "G1_3",
+          "name": "Mud Burrow",
+          "level": 3,
+          "town": false
+        },
+        {
+          "id": "G1_4",
+          "name": "The Grelwood",
+          "level": 4,
+          "town": false
+        },
+        {
+          "id": "G1_5",
+          "name": "The Red Vale",
+          "level": 5,
+          "town": false,
+          "rewards": [
+            "Entangle (lvl 2 gem, Red Vale league mechanic): clear with Contagion + Entangle",
+            "Essence Drain (lvl 3 gem, Rust King): Swift Affliction I, Chain I"
+          ]
+        },
+        {
+          "id": "G1_6",
+          "name": "The Grim Tangle",
+          "level": 6,
+          "town": false
+        },
+        {
+          "id": "G1_7",
+          "name": "Cemetery of the Eternals",
+          "level": 7,
+          "town": false,
+          "rewards": [
+            "League mechanic: Regal"
+          ]
+        },
+        {
+          "id": "G1_8",
+          "name": "Mausoleum of the Praetor",
+          "level": 8,
+          "town": false
+        },
+        {
+          "id": "G1_9",
+          "name": "Tomb of the Consort",
+          "level": 8,
+          "town": false,
+          "rewards": [
+            "League mechanic: amulet"
+          ]
+        },
+        {
+          "id": "G1_11",
+          "name": "Hunting Grounds",
+          "level": 10,
+          "town": false,
+          "rewards": [
+            "Hunting Grounds, The Crowbell: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G1_12",
+          "name": "Freythorn",
+          "level": 11,
+          "town": false,
+          "rewards": [
+            "Freythorn, King in the Mists: +30 Spirit",
+            "Spirit gem from Freythorn: Ravenous Swarm + Corrosion"
+          ]
+        },
+        {
+          "id": "G1_13_1",
+          "name": "Ogham Farmlands",
+          "level": 12,
+          "town": false,
+          "rewards": [
+            "Ogham Farmlands, Una's Hut: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G1_13_2",
+          "name": "Ogham Village",
+          "level": 13,
+          "town": false
+        },
+        {
+          "id": "G1_14",
+          "name": "The Manor Ramparts",
+          "level": 14,
+          "town": false,
+          "rewards": [
+            "League mechanic: level 5 gem"
+          ]
+        },
+        {
+          "id": "G1_10",
+          "name": "Root Hollow",
+          "level": 15,
+          "town": false,
+          "side": "Side area off The Grelwood (level 15): not on the way, come back later if you want"
+        },
+        {
+          "id": "G1_15",
+          "name": "Ogham Manor",
+          "level": 15,
+          "town": false,
+          "rewards": [
+            "Ogham Manor, Candlemass: +20 maximum life",
+            "League mechanic: Alchemy"
+          ]
+        }
+      ]
+    },
+    {
+      "act": 2,
+      "zones": [
+        {
+          "id": "G2_town",
+          "name": "The Ardura Caravan",
+          "level": null,
+          "town": true,
+          "rewards": [
+            "Look for +Chaos Spell wands/staves at Shambrin (Ardura Caravan) every level around 18-25"
+          ]
+        },
+        {
+          "id": "G2_1",
+          "name": "Vastiri Outskirts",
+          "level": 16,
+          "town": false,
+          "rewards": [
+            "Vastiri Outskirts camp: guaranteed level 2 support gem",
+            "Vastiri Outskirts camp: guaranteed lvl 2 support gem"
+          ]
+        },
+        {
+          "id": "G2_10_1",
+          "name": "Mawdun Quarry",
+          "level": 17,
+          "town": false
+        },
+        {
+          "id": "G2_10_2",
+          "name": "Mawdun Mine",
+          "level": 18,
+          "town": false
+        },
+        {
+          "id": "G2_2",
+          "name": "Traitor's Passage",
+          "level": 19,
+          "town": false
+        },
+        {
+          "id": "G2_3",
+          "name": "The Halani Gates",
+          "level": 20,
+          "town": false
+        },
+        {
+          "id": "G2_4_1",
+          "name": "Keth",
+          "level": 21,
+          "town": false,
+          "rewards": [
+            "Keth, Kabala: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G2_5_1",
+          "name": "Mastodon Badlands",
+          "level": 21,
+          "town": false,
+          "rewards": [
+            "Mastodon Badlands: Lesser Jeweller's Orb, use it on Bonestorm"
+          ]
+        },
+        {
+          "id": "G2_6",
+          "name": "Valley of the Titans",
+          "level": 21,
+          "town": false,
+          "rewards": [
+            "Valley of the Titans, Medallion: take 30% increased charm charges gained (+1 charm slot)",
+            "League mechanic: random unique",
+            "League mechanic: unique"
+          ]
+        },
+        {
+          "id": "G2_4_2",
+          "name": "The Lost City",
+          "level": 22,
+          "town": false
+        },
+        {
+          "id": "G2_5_2",
+          "name": "The Bone Pits",
+          "level": 22,
+          "town": false
+        },
+        {
+          "id": "G2_7",
+          "name": "The Titan Grotto",
+          "level": 22,
+          "town": false
+        },
+        {
+          "id": "G2_13",
+          "name": "Trial of the Sekhemas",
+          "level": 22,
+          "town": false,
+          "trial": true,
+          "rewards": [
+            "Ascend: Lich, take Soulless Form"
+          ]
+        },
+        {
+          "id": "G2_4_3",
+          "name": "Buried Shrines",
+          "level": 23,
+          "town": false,
+          "rewards": [
+            "League mechanic: Lesser Jeweller's Orb",
+            "League mechanic: Lesser Jeweller's"
+          ]
+        },
+        {
+          "id": "G2_8",
+          "name": "Deshar",
+          "level": 28,
+          "town": false,
+          "rewards": [
+            "Deshar, Final Letter: 2 weapon set points",
+            "Spires of Deshar, Sisters of Garukhan: +10% lightning resistance"
+          ]
+        },
+        {
+          "id": "G2_9_1",
+          "name": "Path of Mourning",
+          "level": 29,
+          "town": false
+        },
+        {
+          "id": "G2_9_2",
+          "name": "The Spires of Deshar",
+          "level": 30,
+          "town": false,
+          "rewards": [
+            "Spires of Deshar, Sisters of Garukhan: +10% lightning resistance"
+          ]
+        },
+        {
+          "id": "G2_11",
+          "name": "The Dreadnought's Wake",
+          "level": 30,
+          "town": false
+        },
+        {
+          "id": "G2_12",
+          "name": "Dreadnought",
+          "level": 31,
+          "town": false
+        }
+      ]
+    },
+    {
+      "act": 3,
+      "zones": [
+        {
+          "id": "G3_town",
+          "name": "Ziggurat Encampment",
+          "level": null,
+          "town": true
+        },
+        {
+          "id": "G3_1",
+          "name": "Sandswept Marsh",
+          "level": 33,
+          "town": false,
+          "rewards": [
+            "Sandswept Marsh camp: guaranteed Lesser Jeweller's Orb"
+          ]
+        },
+        {
+          "id": "G3_3",
+          "name": "Jungle Ruins",
+          "level": 34,
+          "town": false,
+          "rewards": [
+            "Jungle Ruins, Mighty Silverfist: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G3_2_1",
+          "name": "Infested Barrens",
+          "level": 35,
+          "town": false
+        },
+        {
+          "id": "G3_4",
+          "name": "The Venom Crypts",
+          "level": 35,
+          "town": false,
+          "rewards": [
+            "Venom Crypts, Venom Draught: take 25% increased stun threshold"
+          ]
+        },
+        {
+          "id": "G3_5",
+          "name": "Chimeral Wetlands",
+          "level": 36,
+          "town": false
+        },
+        {
+          "id": "G3_6_1",
+          "name": "Jiquani's Machinarium",
+          "level": 37,
+          "town": false,
+          "rewards": [
+            "Jiquani's Machinarium, Blackjaw: +10% fire resistance"
+          ]
+        },
+        {
+          "id": "G3_6_2",
+          "name": "Jiquani's Sanctum",
+          "level": 38,
+          "town": false
+        },
+        {
+          "id": "G3_10",
+          "name": "The Trial of Chaos",
+          "level": 38,
+          "town": false,
+          "trial": true
+        },
+        {
+          "id": "G3_10_Airlock",
+          "name": "The Temple of Chaos",
+          "level": 38,
+          "town": false
+        },
+        {
+          "id": "G3_2_2",
+          "name": "The Matlan Waterways",
+          "level": 39,
+          "town": false
+        },
+        {
+          "id": "G3_7",
+          "name": "The Azak Bog",
+          "level": 40,
+          "town": false,
+          "rewards": [
+            "Azak Bog, Ignagduk: +30 Spirit"
+          ]
+        },
+        {
+          "id": "G3_8",
+          "name": "The Drowned City",
+          "level": 40,
+          "town": false
+        },
+        {
+          "id": "G3_9",
+          "name": "The Molten Vault",
+          "level": 41,
+          "town": false
+        },
+        {
+          "id": "G3_11",
+          "name": "Apex of Filth",
+          "level": 41,
+          "town": false
+        },
+        {
+          "id": "G3_12",
+          "name": "Temple of Kopec",
+          "level": 42,
+          "town": false
+        },
+        {
+          "id": "G3_14",
+          "name": "Utzaal",
+          "level": 43,
+          "town": false
+        },
+        {
+          "id": "G3_15",
+          "name": "Library of Kamasa",
+          "level": 43,
+          "town": false
+        },
+        {
+          "id": "G3_16",
+          "name": "Aggorat",
+          "level": 44,
+          "town": false,
+          "rewards": [
+            "Aggorat, Blood Sacrifice: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G3_17",
+          "name": "The Black Chambers",
+          "level": 45,
+          "town": false
+        }
+      ]
+    },
+    {
+      "act": 4,
+      "zones": [
+        {
+          "id": "G4_town",
+          "name": "Kingsmarch",
+          "level": null,
+          "town": true
+        },
+        {
+          "id": "G4_1_1",
+          "name": "Isle of Kin",
+          "level": 46,
+          "town": false
+        },
+        {
+          "id": "G4_2_1",
+          "name": "Kedge Bay",
+          "level": 46,
+          "town": false
+        },
+        {
+          "id": "G4_3_1",
+          "name": "Whakapanu Island",
+          "level": 46,
+          "town": false,
+          "rewards": [
+            "Whakapanu Island, Great White One: +30% global armour, evasion and ES"
+          ]
+        },
+        {
+          "id": "G4_4_1",
+          "name": "Eye of Hinekora",
+          "level": 46,
+          "town": false
+        },
+        {
+          "id": "G4_5_1",
+          "name": "Abandoned Prison",
+          "level": 46,
+          "town": false
+        },
+        {
+          "id": "G4_7",
+          "name": "Shrike Island",
+          "level": 46,
+          "town": false
+        },
+        {
+          "id": "G4_1_2",
+          "name": "Volcanic Warrens",
+          "level": 47,
+          "town": false
+        },
+        {
+          "id": "G4_2_2",
+          "name": "Journey's End",
+          "level": 47,
+          "town": false,
+          "rewards": [
+            "Journey's End, Captain Hartlin: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G4_3_2",
+          "name": "Singing Caverns",
+          "level": 47,
+          "town": false
+        },
+        {
+          "id": "G4_4_2",
+          "name": "Halls of the Dead",
+          "level": 47,
+          "town": false,
+          "rewards": [
+            "Halls of the Dead, Yama: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G4_5_2",
+          "name": "Solitary Confinement",
+          "level": 47,
+          "town": false
+        },
+        {
+          "id": "G4_4_3",
+          "name": "Trial of the Ancestors",
+          "level": 51,
+          "town": false,
+          "trial": true
+        },
+        {
+          "id": "G4_8a",
+          "name": "Arastas",
+          "level": 52,
+          "town": false
+        },
+        {
+          "id": "G4_10",
+          "name": "The Excavation",
+          "level": 52,
+          "town": false
+        },
+        {
+          "id": "G4_9_",
+          "name": "Isle of Decay",
+          "level": 53,
+          "town": false
+        },
+        {
+          "id": "G4_11_1a",
+          "name": "Ngakanu",
+          "level": 53,
+          "town": false,
+          "rewards": [
+            "Ngakanu (end of Act 4): Greater Jeweller's Orb, use it on Essence Drain"
+          ]
+        },
+        {
+          "id": "G4_11_2",
+          "name": "Heart of the Tribe",
+          "level": 53,
+          "town": false
+        },
+        {
+          "id": "G4_13",
+          "name": "Plunder's Point",
+          "level": 53,
+          "town": false
+        },
+        {
+          "id": "G4_14",
+          "name": "Brinerot Cove",
+          "level": 53,
+          "town": false
+        }
+      ]
+    },
+    {
+      "act": 5,
+      "zones": [
+        {
+          "id": "G5_town",
+          "name": "The Hideaway",
+          "level": null,
+          "town": true
+        },
+        {
+          "id": "G5_1",
+          "name": "Oriath Harbour",
+          "level": 54,
+          "town": false
+        },
+        {
+          "id": "G5_2",
+          "name": "Slums of Theopolis",
+          "level": 54,
+          "town": false
+        },
+        {
+          "id": "G5_3_1",
+          "name": "The Cisterns",
+          "level": 55,
+          "town": false
+        },
+        {
+          "id": "G5_5",
+          "name": "Plaza of Patrons",
+          "level": 55,
+          "town": false
+        },
+        {
+          "id": "G5_6",
+          "name": "The Grand Arena",
+          "level": 56,
+          "town": false,
+          "rewards": [
+            "Act 5: Theater of Flesh (Den of Pleasure) and Thrax (Grand Arena): 2 weapon set points each"
+          ]
+        },
+        {
+          "id": "G5_7",
+          "name": "Eternal Pantheon",
+          "level": 56,
+          "town": false
+        },
+        {
+          "id": "G5_8_1",
+          "name": "The Hallowed Tombs",
+          "level": 56,
+          "town": false
+        },
+        {
+          "id": "G5_9",
+          "name": "Gardens of Cecilia",
+          "level": 57,
+          "town": false
+        },
+        {
+          "id": "G5_10",
+          "name": "Fallen Estates",
+          "level": 57,
+          "town": false
+        },
+        {
+          "id": "G5_8_2",
+          "name": "Blighted Crypt",
+          "level": 58,
+          "town": false,
+          "rewards": [
+            "Act 5: Blighted Crypt, Source of the Blight: +40 Spirit"
+          ]
+        },
+        {
+          "id": "G5_11",
+          "name": "Estate of the High Templar",
+          "level": 58,
+          "town": false
+        },
+        {
+          "id": "G5_12",
+          "name": "The Undercroft",
+          "level": 58,
+          "town": false
+        },
+        {
+          "id": "G5_4",
+          "name": "Den of Pleasure",
+          "level": 59,
+          "town": false,
+          "rewards": [
+            "Act 5: Theater of Flesh (Den of Pleasure) and Thrax (Grand Arena): 2 weapon set points each"
+          ]
+        },
+        {
+          "id": "G5_13",
+          "name": "Cradle of the Nine",
+          "level": 59,
+          "town": false
+        },
+        {
+          "id": "G5_14",
+          "name": "The Procession Hall",
+          "level": 59,
+          "town": false
+        },
+        {
+          "id": "G5_15",
+          "name": "Noble Terraces",
+          "level": 60,
+          "town": false
+        },
+        {
+          "id": "G5_16",
+          "name": "Square of the Saviour",
+          "level": 60,
+          "town": false
+        }
+      ]
+    },
+    {
+      "act": 6,
+      "zones": [
+        {
+          "id": "G6_town",
+          "name": "All That Remains",
+          "level": null,
+          "town": true
+        },
+        {
+          "id": "G6_1",
+          "name": "Corrupted Expanse",
+          "level": 61,
+          "town": false
+        },
+        {
+          "id": "G6_2",
+          "name": "Asala's Dream",
+          "level": 61,
+          "town": false
+        },
+        {
+          "id": "G6_3",
+          "name": "Doryani's Dream",
+          "level": 61,
+          "town": false
+        },
+        {
+          "id": "G6_4",
+          "name": "Tavakai's Dream",
+          "level": 61,
+          "town": false
+        },
+        {
+          "id": "G6_5",
+          "name": "Oriana's Dream",
+          "level": 63,
+          "town": false,
+          "rewards": [
+            "Act 6: Oriana's Dream, Church of the Fractured: 2 weapon set points"
+          ]
+        },
+        {
+          "id": "G6_6_1",
+          "name": "Domain of the Beast",
+          "level": 64,
+          "town": false
+        },
+        {
+          "id": "G6_6_2",
+          "name": "Nexus of Nightmare",
+          "level": 64,
+          "town": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2828 @@
+{
+ "id": "campaign",
+ "type": "campaign",
+ "title": "Campaign: what to do in each zone",
+ "source": "Act 1 written by hand from the 1.0 game data, checked against your game log. Acts 2-6 put together from the 1.0 quest data (poe2db.tw, CC BY-NC-SA, reworded), zone bosses (exiledata 1.0.0.2.x) and your build guide. Ticks itself from the game log where it can.",
+ "always": [
+  {
+   "id": "vendor",
+   "text": "Check vendors every level for +Chaos / +All Spell levels, movement speed boots, life, resistances",
+   "why": "Vendor search: \"^\\+.*ills$|st spe|nt speed|um li\""
+  },
+  {
+   "id": "gemlvl",
+   "text": "Level Essence Drain first, always"
+  },
+  {
+   "id": "wither",
+   "text": "Withered Wand? Cast its Chaos Bolt on bosses to stack Wither"
+  }
+ ],
+ "acts": [
+  {
+   "act": 1,
+   "notes": [
+    {
+     "id": "a1-str",
+     "text": "Take a Strength node or gear: Entangle and Volcano need Str"
+    },
+    {
+     "id": "a1-magarea",
+     "text": "Magnified Area I on Contagion"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G1_town",
+     "steps": [
+      {
+       "id": "a1-contagion",
+       "tag": "story",
+       "after": "G1_1",
+       "text": "Talk to Renly (blacksmith) for his reward: an uncut skill gem. Make it Contagion, support: Unleash"
+      },
+      {
+       "id": "a1-passive1",
+       "tag": "story",
+       "after": "G1_1",
+       "text": "Spend your passive point (Build tab shows which one)",
+       "passives": 1
+      },
+      {
+       "id": "a1-devourer-reward",
+       "tag": "opt",
+       "after": "a1-devourer",
+       "text": "Renly: reward for the Devourer",
+       "reward": "100 gold + uncut support gem"
+      },
+      {
+       "id": "a1-varric",
+       "tag": "league",
+       "after": "G1_4",
+       "text": "League: talk to Varric about the supplies, then fight his battles (Forest Outpost first)",
+       "implied": [
+        "Conquerors_ForestCamp"
+       ]
+      },
+      {
+       "id": "a1-runes",
+       "tag": "story",
+       "after": "G1_5",
+       "text": "Give the Runes of Power to Renly and take the rune spikes",
+       "implied": [
+        "G1_7"
+       ]
+      },
+      {
+       "id": "a1-copper",
+       "tag": "league",
+       "after": "a1-hammer",
+       "text": "League: give Varric the Reforging Hammer. Forgemark a rare weapon with Crimson Copper, then use his Reforging Bench"
+      },
+      {
+       "id": "a1-ring",
+       "tag": "story",
+       "after": "a1-lachlann",
+       "text": "Give Count Lachlann's ring to Una and watch the Hooded One wake up"
+      },
+      {
+       "id": "a1-finn",
+       "tag": "opt",
+       "after": "a1-king",
+       "text": "Talk to Finn: King in the Mists reward",
+       "reward": "Ruby Charm"
+      },
+      {
+       "id": "a1-lute-give",
+       "tag": "opt",
+       "star": true,
+       "after": "a1-lute",
+       "text": "Give Una her lute, then use the Book of Specialisation she gives you",
+       "reward": "2 weapon set passive points"
+      },
+      {
+       "id": "a1-bonestorm",
+       "tag": "story",
+       "after": "G1_13_2",
+       "text": "Talk to Leitis for her reward: uncut level 5 skill gem. Make it Bonestorm, supports: Burgeon I, Zenith I"
+      },
+      {
+       "id": "a1-forge",
+       "tag": "opt",
+       "after": "a1-tools",
+       "text": "Give Renly his smithing tools: he fixes his salvage bench"
+      },
+      {
+       "id": "a1-east",
+       "tag": "story",
+       "after": "a1-geonor",
+       "text": "Act 1 done: talk to the Hooded One and travel east to Act 2",
+       "implied": [
+        "G2_town"
+       ]
+      }
+     ],
+     "name": "Clearfell Encampment",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G1_1",
+     "steps": [
+      {
+       "id": "a1-unearth",
+       "tag": "build",
+       "text": "Pick up the skill gem on the beach: Unearth"
+      },
+      {
+       "id": "a1-miller",
+       "tag": "story",
+       "text": "Kill the Bloated Miller at the end of the beach",
+       "say": "Mortimer: Well done! Please come inside.",
+       "implied": [
+        "G1_town"
+       ]
+      }
+     ],
+     "name": "The Riverbank",
+     "level": 1,
+     "kind": "main"
+    },
+    {
+     "id": "G1_2",
+     "steps": [
+      {
+       "id": "a1-caravan",
+       "tag": "league",
+       "text": "League: kill the guards at the caravan, open it, talk to Varric",
+       "say": "Varric: Now... open this damn thing, will you?"
+      },
+      {
+       "id": "a1-volcano",
+       "tag": "build",
+       "text": "Level 1 uncut gem at the campsite here: Volcano (for bosses)"
+      },
+      {
+       "id": "a1-beira",
+       "tag": "boss",
+       "star": true,
+       "text": "Kill Beira of the Rotten Pack",
+       "reward": "+10% cold resistance"
+      },
+      {
+       "id": "a1-mudburrow",
+       "tag": "opt",
+       "text": "Side cave: Mud Burrow (the Devourer, support gem from Renly)",
+       "enter": "G1_3"
+      }
+     ],
+     "name": "Clearfell",
+     "level": 2,
+     "kind": "main"
+    },
+    {
+     "id": "G1_3",
+     "steps": [
+      {
+       "id": "a1-devourer",
+       "tag": "opt",
+       "text": "Kill the Devourer, then see Renly in town",
+       "reward": "100 gold + uncut support gem"
+      }
+     ],
+     "name": "Mud Burrow",
+     "level": 3,
+     "kind": "side"
+    },
+    {
+     "id": "G1_4",
+     "steps": [
+      {
+       "id": "a1-una",
+       "tag": "story",
+       "text": "Find Una and talk to her",
+       "say": "Una: I'll wait here. The old magicks will protect me.",
+       "implied": [
+        "G1_7"
+       ]
+      },
+      {
+       "id": "a1-supplies",
+       "tag": "league",
+       "text": "League: find Varric's supplies in this zone",
+       "implied": [
+        "Conquerors_ForestCamp"
+       ]
+      },
+      {
+       "id": "a1-redvale",
+       "tag": "story",
+       "text": "Take the side path to the Red Vale",
+       "enter": "G1_5"
+      },
+      {
+       "id": "a1-spikes",
+       "tag": "story",
+       "after": "G1_5",
+       "text": "With the rune spikes from Renly: hammer them in where Una shows you, then talk to her",
+       "implied": [
+        "a1-roots",
+        "G1_7"
+       ]
+      }
+     ],
+     "note": "Root Hollow (area level 15) is a side area off this zone: skip it now.",
+     "name": "The Grelwood",
+     "level": 4,
+     "kind": "main"
+    },
+    {
+     "id": "G1_5",
+     "steps": [
+      {
+       "id": "a1-entangle",
+       "tag": "build",
+       "text": "League event here: level 2 uncut gem. Make it Entangle (clear with Contagion + Entangle)"
+      },
+      {
+       "id": "a1-obelisks",
+       "tag": "story",
+       "text": "Light the 3 Obelisks of Rust and pick up the Runes of Power",
+       "implied": [
+        "G1_7"
+       ]
+      },
+      {
+       "id": "a1-ed",
+       "tag": "story",
+       "star": true,
+       "text": "Kill the Rust King: level 3 uncut gem. Make it Essence Drain, supports: Swift Affliction I, Chain I",
+       "implied": [
+        "G1_7"
+       ]
+      }
+     ],
+     "note": "Then go to town: Renly turns the runes into rune spikes.",
+     "name": "The Red Vale",
+     "level": 5,
+     "kind": "main"
+    },
+    {
+     "id": "G1_6",
+     "steps": [
+      {
+       "id": "a1-roots",
+       "tag": "story",
+       "text": "Roots block the way: summon Una there (needs the rune spikes done first)",
+       "say": "Una: The old magicks still thrive! The way is open. Please, hurry.",
+       "implied": [
+        "G1_7"
+       ]
+      }
+     ],
+     "name": "The Grim Tangle",
+     "level": 6,
+     "kind": "main"
+    },
+    {
+     "id": "G1_7",
+     "steps": [
+      {
+       "id": "a1-lachlann-meet",
+       "tag": "story",
+       "text": "Talk to Lachlann the Lost at the Memorial Gate",
+       "say": "Lachlann the Lost: Quickly! My family has been abducted!",
+       "implied": [
+        "a1-gate"
+       ]
+      },
+      {
+       "id": "a1-keys",
+       "tag": "story",
+       "text": "Get both key pieces: Tomb of the Consort (Asinia) and Mausoleum of the Praetor (Draven)",
+       "implied": [
+        "a1-gate"
+       ]
+      },
+      {
+       "id": "a1-gate",
+       "tag": "story",
+       "text": "Put both key pieces in the Memorial Gate",
+       "say": "Lachlann the Lost: At last! It's open! Praise the First Ones!"
+      },
+      {
+       "id": "a1-lachlann",
+       "tag": "story",
+       "text": "Follow Lachlann, kill him, pick up Count Lachlann's Ring",
+       "say": "Lachlann of Endless Lament: Together... at last..."
+      }
+     ],
+     "note": "Hunting Grounds (next) is also reached from this cemetery.",
+     "name": "Cemetery of the Eternals",
+     "level": 7,
+     "kind": "main"
+    },
+    {
+     "id": "G1_9",
+     "steps": [
+      {
+       "id": "a1-asinia",
+       "tag": "story",
+       "text": "Kill Asinia and pick up her key piece",
+       "implied": [
+        "a1-gate"
+       ]
+      },
+      {
+       "id": "a1-l-amulet",
+       "tag": "league",
+       "text": "League event here: an amulet (build guide)"
+      }
+     ],
+     "name": "Tomb of the Consort",
+     "level": 8,
+     "kind": "main"
+    },
+    {
+     "id": "G1_8",
+     "steps": [
+      {
+       "id": "a1-draven",
+       "tag": "story",
+       "text": "Kill Draven and pick up his key piece",
+       "implied": [
+        "a1-gate"
+       ]
+      },
+      {
+       "id": "a1-hammer",
+       "tag": "league",
+       "text": "League: use the Blood Basin, kill the Sanguar Acolyte, pick up the Reforging Hammer"
+      }
+     ],
+     "name": "Mausoleum of the Praetor",
+     "level": 8,
+     "kind": "main"
+    },
+    {
+     "id": "G1_11",
+     "steps": [
+      {
+       "id": "a1-crowbell",
+       "tag": "boss",
+       "star": true,
+       "text": "Kill the Crowbell",
+       "reward": "2 weapon set passive points"
+      },
+      {
+       "id": "a1-hunt",
+       "tag": "opt",
+       "text": "Talk to Delwyn and finish his hunt (follow the spirit, kill the marked monster)",
+       "say": "Delwyn: That were a good hunt!"
+      },
+      {
+       "id": "a1-freythorn",
+       "tag": "opt",
+       "star": true,
+       "text": "Side zone: Freythorn (King in the Mists: +30 Spirit)",
+       "enter": "G1_12"
+      }
+     ],
+     "name": "Hunting Grounds",
+     "level": 10,
+     "kind": "main"
+    },
+    {
+     "id": "G1_12",
+     "steps": [
+      {
+       "id": "a1-king",
+       "tag": "opt",
+       "star": true,
+       "text": "Clear the ritual altars, then kill the King in the Mists",
+       "reward": "+30 Spirit, and a Ruby Charm from Finn",
+       "say": "The King in the Mists: We will meet again..."
+      },
+      {
+       "id": "a1-spirit",
+       "tag": "build",
+       "text": "Spirit gem from here: Ravenous Swarm + Corrosion"
+      }
+     ],
+     "name": "Freythorn",
+     "level": 11,
+     "kind": "side"
+    },
+    {
+     "id": "G1_13_1",
+     "steps": [
+      {
+       "id": "a1-lute",
+       "tag": "opt",
+       "star": true,
+       "text": "Find Una's lute in her house here (give it to her in town)",
+       "reward": "2 weapon set passive points"
+      }
+     ],
+     "name": "Ogham Farmlands",
+     "level": 12,
+     "kind": "main"
+    },
+    {
+     "id": "G1_13_2",
+     "steps": [
+      {
+       "id": "a1-executioner",
+       "tag": "story",
+       "text": "Kill the Executioner, free the prisoner (Leitis), talk to her",
+       "implied": [
+        "G1_14"
+       ]
+      },
+      {
+       "id": "a1-tools",
+       "tag": "opt",
+       "text": "Find Renly's smithing tools (he fixes his salvage bench)"
+      }
+     ],
+     "name": "Ogham Village",
+     "level": 13,
+     "kind": "main"
+    },
+    {
+     "id": "G1_14",
+     "steps": [
+      {
+       "id": "a1-l-gem5",
+       "tag": "league",
+       "text": "League event here: level 5 gem (build guide)"
+      }
+     ],
+     "name": "The Manor Ramparts",
+     "level": 14,
+     "kind": "main"
+    },
+    {
+     "id": "G1_15",
+     "steps": [
+      {
+       "id": "a1-cold",
+       "tag": "build",
+       "text": "Before the end boss: get your cold resistance up"
+      },
+      {
+       "id": "a1-candlemass",
+       "tag": "boss",
+       "star": true,
+       "text": "Kill Candlemass, the Living Rite",
+       "reward": "+20 maximum life"
+      },
+      {
+       "id": "a1-geonor",
+       "tag": "story",
+       "text": "Kill Count Geonor, the Mad Wolf (end of Act 1)",
+       "implied": [
+        "G2_town"
+       ]
+      },
+      {
+       "id": "a1-l-alch",
+       "tag": "league",
+       "text": "League event here: Orb of Alchemy (build guide)"
+      }
+     ],
+     "name": "Ogham Manor",
+     "level": 15,
+     "kind": "main"
+    },
+    {
+     "id": "G1_10",
+     "steps": [],
+     "name": "Root Hollow",
+     "level": 15,
+     "kind": "side"
+    },
+    {
+     "id": "Conquerors_ForestCamp",
+     "steps": [
+      {
+       "id": "a1-l-outpost",
+       "tag": "league",
+       "text": "Win the battle: Tormund, Vanguard Officer",
+       "say": "Varric: Let's meet back in Clearfell."
+      }
+     ],
+     "name": "Forest Outpost",
+     "level": 5,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Village_Offense",
+     "steps": [
+      {
+       "id": "a1-l-hamlet",
+       "tag": "league",
+       "text": "Win the battle: Bortol, Raider Captain"
+      }
+     ],
+     "name": "Corrupted Hamlet",
+     "level": 7,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_NobleCemetery",
+     "steps": [
+      {
+       "id": "a1-l-cemetery",
+       "tag": "league",
+       "text": "Win the battle: Stenor, the Dusk Bringer and Trivian, the Dawn Caller"
+      }
+     ],
+     "name": "Crimson Cemetery",
+     "level": 8,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Village_Defence",
+     "steps": [
+      {
+       "id": "a1-l-village",
+       "tag": "league",
+       "text": "Defend the village"
+      }
+     ],
+     "name": "Threatened Village",
+     "level": 13,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Prison",
+     "steps": [
+      {
+       "id": "a1-l-prison",
+       "tag": "league",
+       "text": "Win the battle: Moricar, the Fell Warden"
+      }
+     ],
+     "name": "Ogham Prison",
+     "level": 15,
+     "kind": "league"
+    }
+   ]
+  },
+  {
+   "act": 2,
+   "notes": [
+    {
+     "id": "a2-ed",
+     "text": "Essence Drain: Swift Affliction II, Chain II, Zenith I (weapon set 1)"
+    },
+    {
+     "id": "a2-bonestorm",
+     "text": "Bonestorm: Zenith I, Burgeon I, Considered Casting (weapon set 2)"
+    },
+    {
+     "id": "a2-sets",
+     "text": "Once you have all 8 weapon-set points: set 1 = chaos spells, set 2 = Bonestorm/Unearth"
+    },
+    {
+     "id": "a2-res",
+     "text": "Lightning resistance next"
+    },
+    {
+     "id": "a2-quest",
+     "text": "Quest reward: charm charges gained"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G2_town",
+     "steps": [
+      {
+       "id": "a2-weapon",
+       "tag": "build",
+       "text": "Look for +Chaos Spell wands/staves at Shambrin (Ardura Caravan) every level around 18-25",
+       "why": "Item-level breakpoints come from the guide and were not re-checked against 1.0"
+      },
+      {
+       "id": "a2-1",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-2",
+       "tag": "story",
+       "text": "Talk to the Sekhema",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-3",
+       "tag": "story",
+       "text": "Talk to Asala",
+       "quest": "The Trail of Corruption",
+       "after": "G2_10_1"
+      },
+      {
+       "id": "a2-6",
+       "tag": "story",
+       "text": "Talk to Risu about the closed Gates",
+       "quest": "The Trail of Corruption",
+       "after": "G2_3"
+      },
+      {
+       "id": "a2-21",
+       "tag": "story",
+       "text": "Talk to Zarka",
+       "quest": "The City of Seven Waters",
+       "after": "G2_4_3",
+       "reward": "400 Gold, Uncut Support Gem"
+      },
+      {
+       "id": "a2-26",
+       "tag": "story",
+       "text": "Get the reward from Zarka",
+       "quest": "A Crown of Stone",
+       "reward": "400 Gold, Uncut Support Gem"
+      },
+      {
+       "id": "a2-27",
+       "tag": "opt",
+       "text": "Bring the Final Letter",
+       "quest": "Tradition's Toll",
+       "after": "G2_8"
+      },
+      {
+       "id": "a2-28",
+       "tag": "opt",
+       "text": "Talk to Shambrin",
+       "quest": "Tradition's Toll"
+      },
+      {
+       "id": "a2-29",
+       "tag": "opt",
+       "text": "Use the Book of Specialisation",
+       "quest": "Tradition's Toll",
+       "reward": "Book of Specialisation (2 weapon set passive points)"
+      },
+      {
+       "id": "a2-34",
+       "tag": "league",
+       "text": "Talk to Varric in the Ardura Caravan",
+       "quest": "A Call to Arms"
+      }
+     ],
+     "name": "The Ardura Caravan",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G2_1",
+     "steps": [
+      {
+       "id": "a2-support",
+       "tag": "build",
+       "text": "Vastiri Outskirts camp: guaranteed lvl 2 support gem"
+      },
+      {
+       "id": "a2-13",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Earning Passage"
+      },
+      {
+       "id": "a2-14",
+       "tag": "story",
+       "text": "Kill the Hyenic Raiders",
+       "quest": "Earning Passage"
+      },
+      {
+       "id": "a2-15",
+       "tag": "story",
+       "text": "Kill Rathbreaker",
+       "quest": "Earning Passage"
+      },
+      {
+       "id": "a2-16",
+       "tag": "story",
+       "text": "Talk to Zarka",
+       "quest": "Earning Passage",
+       "reward": "200 Gold, Uncut Skill Gem Level 5"
+      }
+     ],
+     "name": "Vastiri Outskirts",
+     "level": 16,
+     "kind": "main"
+    },
+    {
+     "id": "G2_10_1",
+     "steps": [],
+     "name": "Mawdun Quarry",
+     "level": 17,
+     "kind": "main"
+    },
+    {
+     "id": "G2_10_2",
+     "steps": [
+      {
+       "id": "a2-4",
+       "tag": "story",
+       "text": "Kill Rudja, Dread Engineer",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-5",
+       "tag": "story",
+       "text": "Talk to the Defector",
+       "quest": "The Trail of Corruption"
+      }
+     ],
+     "name": "Mawdun Mine",
+     "level": 18,
+     "kind": "main"
+    },
+    {
+     "id": "G2_2",
+     "steps": [
+      {
+       "id": "a2-36",
+       "tag": "boss",
+       "text": "Kill Balbala, the Traitor"
+      }
+     ],
+     "name": "Traitor's Passage",
+     "level": 19,
+     "kind": "main"
+    },
+    {
+     "id": "G2_3",
+     "steps": [
+      {
+       "id": "a2-7",
+       "tag": "story",
+       "text": "Assist Asala in opening the Gates",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-8",
+       "tag": "story",
+       "text": "Open the second Gate",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-9",
+       "tag": "story",
+       "text": "Open the third Gate",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-10",
+       "tag": "story",
+       "text": "Kill Jamanra, the Risen King",
+       "quest": "The Trail of Corruption"
+      }
+     ],
+     "name": "The Halani Gates",
+     "level": 20,
+     "kind": "main"
+    },
+    {
+     "id": "G2_4_1",
+     "steps": [
+      {
+       "id": "a2-37",
+       "tag": "boss",
+       "text": "Kill Kabala, Constrictor Queen",
+       "reward": "2 weapon set points",
+       "star": true
+      }
+     ],
+     "name": "Keth",
+     "level": 21,
+     "kind": "main"
+    },
+    {
+     "id": "G2_5_1",
+     "steps": [
+      {
+       "id": "a2-jewel",
+       "tag": "build",
+       "text": "Mastodon Badlands: Lesser Jeweller's Orb, use it on Bonestorm"
+      }
+     ],
+     "name": "Mastodon Badlands",
+     "level": 21,
+     "kind": "main"
+    },
+    {
+     "id": "G2_6",
+     "steps": [
+      {
+       "id": "a2-35",
+       "tag": "opt",
+       "text": "Place the Relic in the altar that you found",
+       "quest": "Ancient Vows"
+      },
+      {
+       "id": "a2-42",
+       "tag": "opt",
+       "star": true,
+       "text": "Medallion",
+       "reward": "take 30% increased charm charges gained (+1 charm slot)"
+      },
+      {
+       "id": "a2-46",
+       "tag": "league",
+       "text": "League event here: random unique (build guide)"
+      }
+     ],
+     "name": "Valley of the Titans",
+     "level": 21,
+     "kind": "main"
+    },
+    {
+     "id": "G2_4_2",
+     "steps": [],
+     "name": "The Lost City",
+     "level": 22,
+     "kind": "main"
+    },
+    {
+     "id": "G2_5_2",
+     "steps": [
+      {
+       "id": "a2-22",
+       "tag": "story",
+       "text": "Kill Ekbab, Ancient Steed and Iktab, the Deathlord",
+       "quest": "A Theft of Ivory"
+      },
+      {
+       "id": "a2-23",
+       "tag": "story",
+       "text": "Get the Mastodon Tusks",
+       "quest": "A Theft of Ivory",
+       "reward": "400 Gold, Uncut Support Gem"
+      }
+     ],
+     "name": "The Bone Pits",
+     "level": 22,
+     "kind": "main"
+    },
+    {
+     "id": "G2_7",
+     "steps": [
+      {
+       "id": "a2-24",
+       "tag": "story",
+       "text": "Kill Zalmarath, the Colossus",
+       "quest": "A Crown of Stone"
+      },
+      {
+       "id": "a2-25",
+       "tag": "story",
+       "text": "Get the Flame Ruby",
+       "quest": "A Crown of Stone"
+      }
+     ],
+     "name": "The Titan Grotto",
+     "level": 22,
+     "kind": "main"
+    },
+    {
+     "id": "G2_13",
+     "steps": [
+      {
+       "id": "a2-asc",
+       "tag": "build",
+       "text": "Ascend: Lich, take Soulless Form"
+      },
+      {
+       "id": "a2-30",
+       "tag": "story",
+       "text": "Place your Barya into the Relic Altar",
+       "quest": "Ascent to Power"
+      },
+      {
+       "id": "a2-31",
+       "tag": "story",
+       "text": "Talk to Balbala",
+       "quest": "Ascent to Power"
+      },
+      {
+       "id": "a2-32",
+       "tag": "story",
+       "text": "Use the Relic Altar",
+       "quest": "Ascent to Power"
+      },
+      {
+       "id": "a2-33",
+       "tag": "story",
+       "text": "Complete the Trial of the Sekhemas",
+       "quest": "Ascent to Power",
+       "reward": "Urn Relic, Balbala's Barya"
+      }
+     ],
+     "name": "Trial of the Sekhemas",
+     "level": 22,
+     "kind": "trial"
+    },
+    {
+     "id": "G2_4_3",
+     "steps": [
+      {
+       "id": "a2-17",
+       "tag": "story",
+       "text": "Kill Azarian, the Forsaken Son",
+       "quest": "The City of Seven Waters"
+      },
+      {
+       "id": "a2-18",
+       "tag": "story",
+       "text": "Talk to the Water Goddess",
+       "quest": "The City of Seven Waters"
+      },
+      {
+       "id": "a2-19",
+       "tag": "story",
+       "text": "Witness the Water Goddess being put to rest",
+       "quest": "The City of Seven Waters"
+      },
+      {
+       "id": "a2-20",
+       "tag": "story",
+       "text": "Get the Essence of Water",
+       "quest": "The City of Seven Waters"
+      },
+      {
+       "id": "a2-45",
+       "tag": "league",
+       "text": "League event here: Lesser Jeweller's Orb (build guide)"
+      }
+     ],
+     "name": "Buried Shrines",
+     "level": 23,
+     "kind": "main"
+    },
+    {
+     "id": "G2_8",
+     "steps": [
+      {
+       "id": "a2-43",
+       "tag": "opt",
+       "star": true,
+       "text": "Final Letter",
+       "reward": "2 weapon set points"
+      }
+     ],
+     "name": "Deshar",
+     "level": 28,
+     "kind": "main"
+    },
+    {
+     "id": "G2_9_1",
+     "steps": [],
+     "name": "Path of Mourning",
+     "level": 29,
+     "kind": "main"
+    },
+    {
+     "id": "G2_9_2",
+     "steps": [
+      {
+       "id": "a2-11",
+       "tag": "story",
+       "text": "Kill Jamanra, the Abomination",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-12",
+       "tag": "story",
+       "text": "Kill Tor Gul, the Defiler",
+       "quest": "The Trail of Corruption"
+      },
+      {
+       "id": "a2-44",
+       "tag": "opt",
+       "star": true,
+       "text": "Sisters of Garukhan",
+       "reward": "+10% lightning resistance"
+      }
+     ],
+     "name": "The Spires of Deshar",
+     "level": 30,
+     "kind": "main"
+    },
+    {
+     "id": "G2_11",
+     "steps": [],
+     "name": "The Dreadnought's Wake",
+     "level": 30,
+     "kind": "main"
+    },
+    {
+     "id": "G2_12",
+     "steps": [
+      {
+       "id": "a2-38",
+       "tag": "boss",
+       "text": "Kill Jamanra, the Abomination"
+      }
+     ],
+     "name": "Dreadnought",
+     "level": 31,
+     "kind": "main"
+    },
+    {
+     "id": "Conquerors_FaridunGates",
+     "steps": [
+      {
+       "id": "a2-41",
+       "tag": "boss",
+       "text": "Kill Vornas, the Fell Flame"
+      }
+     ],
+     "name": "Fortified Gate",
+     "level": 23,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_SerpentClan",
+     "steps": [
+      {
+       "id": "a2-40",
+       "tag": "boss",
+       "text": "Kill Elzarah, the Cobra Lord"
+      }
+     ],
+     "name": "Serpent Clan Stronghold",
+     "level": 24,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_FaridunQimah",
+     "steps": [
+      {
+       "id": "a2-39",
+       "tag": "boss",
+       "text": "Kill Azmadi, the Faridun Prince"
+      }
+     ],
+     "name": "Arid Reservoir",
+     "level": 32,
+     "kind": "league"
+    }
+   ]
+  },
+  {
+   "act": 3,
+   "notes": [
+    {
+     "id": "a3-effigy",
+     "text": "At level 31 with a lvl 9 gem: Dark Effigy (Overabundance I, Urgent Totems I, Controlled Destruction)"
+    },
+    {
+     "id": "a3-despair",
+     "text": "Despair: Heightened Curse, Decaying Hex"
+    },
+    {
+     "id": "a3-blas",
+     "text": "Blasphemy from the Bog Witch, with Temporal Chains, Magnified Area II, Ritualistic Curse"
+    },
+    {
+     "id": "a3-contagion",
+     "text": "Contagion: Unleash, Magnified Area II, Chaotic Freeze"
+    },
+    {
+     "id": "a3-ed",
+     "text": "Essence Drain: Swift Affliction II, Zenith II, Chain II"
+    },
+    {
+     "id": "a3-quest",
+     "text": "Quest reward: stun threshold"
+    },
+    {
+     "id": "a3-es",
+     "text": "Start taking energy shield nodes (Melding, Heavy Buffer) once you have a few ES items"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G3_town",
+     "steps": [
+      {
+       "id": "a3-2",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-3",
+       "tag": "story",
+       "text": "Talk to Servi",
+       "quest": "Legacy of the Vaal",
+       "after": "G3_3"
+      },
+      {
+       "id": "a3-11",
+       "tag": "story",
+       "text": "Talk to Alva",
+       "quest": "Legacy of the Vaal",
+       "after": "G3_2_2"
+      },
+      {
+       "id": "a3-14",
+       "tag": "story",
+       "text": "Open the door to the Temple of Kopec",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-23",
+       "tag": "opt",
+       "text": "Talk to Oswald in Ziggurat Encampment",
+       "quest": "Treasures of Utzaal",
+       "after": "G3_9"
+      },
+      {
+       "id": "a3-24",
+       "tag": "opt",
+       "text": "Bring The Hammer of Kamasa to Oswald in Ziggurat Encampment",
+       "quest": "Treasures of Utzaal",
+       "reward": "1000 Gold, Uncut Skill Gem Level 11, Artificer's Orb"
+      },
+      {
+       "id": "a3-27",
+       "tag": "league",
+       "text": "Talk to Varric in the Ziggurat Encampment",
+       "quest": "A Call to Arms"
+      }
+     ],
+     "name": "Ziggurat Encampment",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G3_1",
+     "steps": [
+      {
+       "id": "a3-jewel",
+       "tag": "build",
+       "text": "Sandswept Marsh camp: guaranteed Lesser Jeweller's Orb"
+      },
+      {
+       "id": "a3-1",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-28",
+       "tag": "boss",
+       "text": "Kill Rootdredge"
+      }
+     ],
+     "name": "Sandswept Marsh",
+     "level": 33,
+     "kind": "main"
+    },
+    {
+     "id": "G3_3",
+     "steps": [
+      {
+       "id": "a3-29",
+       "tag": "boss",
+       "text": "Kill Mighty Silverfist",
+       "reward": "2 weapon set points",
+       "star": true
+      }
+     ],
+     "name": "Jungle Ruins",
+     "level": 34,
+     "kind": "main"
+    },
+    {
+     "id": "G3_2_1",
+     "steps": [],
+     "name": "Infested Barrens",
+     "level": 35,
+     "kind": "main"
+    },
+    {
+     "id": "G3_4",
+     "steps": [
+      {
+       "id": "a3-43",
+       "tag": "opt",
+       "star": true,
+       "text": "Venom Draught",
+       "reward": "take 25% increased stun threshold"
+      }
+     ],
+     "name": "The Venom Crypts",
+     "level": 35,
+     "kind": "main"
+    },
+    {
+     "id": "G3_5",
+     "steps": [
+      {
+       "id": "a3-4",
+       "tag": "story",
+       "text": "Kill Xyclucian, the Chimera",
+       "quest": "Legacy of the Vaal"
+      }
+     ],
+     "name": "Chimeral Wetlands",
+     "level": 36,
+     "kind": "main"
+    },
+    {
+     "id": "G3_6_1",
+     "steps": [
+      {
+       "id": "a3-5",
+       "tag": "story",
+       "text": "Activate the Stone Altar",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-30",
+       "tag": "boss",
+       "text": "Kill Blackjaw, the Remnant",
+       "reward": "+10% fire resistance",
+       "star": true
+      }
+     ],
+     "name": "Jiquani's Machinarium",
+     "level": 37,
+     "kind": "main"
+    },
+    {
+     "id": "G3_6_2",
+     "steps": [
+      {
+       "id": "a3-6",
+       "tag": "story",
+       "text": "Summon Alva",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-7",
+       "tag": "story",
+       "text": "Talk to Alva",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-8",
+       "tag": "story",
+       "text": "Activate two Generators",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-9",
+       "tag": "story",
+       "text": "Get the Large Soul Core",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-31",
+       "tag": "boss",
+       "text": "Kill Zicoatl, Warden of the Core"
+      }
+     ],
+     "name": "Jiquani's Sanctum",
+     "level": 38,
+     "kind": "main"
+    },
+    {
+     "id": "G3_10",
+     "steps": [
+      {
+       "id": "a3-asc",
+       "tag": "build",
+       "text": "Second ascension: Eternal Life"
+      },
+      {
+       "id": "a3-32",
+       "tag": "boss",
+       "text": "Kill Uxmal, the Beastlord"
+      },
+      {
+       "id": "a3-33",
+       "tag": "boss",
+       "text": "Kill Chetza, the Feathered Plague"
+      },
+      {
+       "id": "a3-34",
+       "tag": "boss",
+       "text": "Kill Bahlak, the Sky Seer"
+      },
+      {
+       "id": "a3-35",
+       "tag": "boss",
+       "text": "Kill The Trialmaster"
+      }
+     ],
+     "name": "The Trial of Chaos",
+     "level": 38,
+     "kind": "trial"
+    },
+    {
+     "id": "G3_10_Airlock",
+     "steps": [],
+     "name": "The Temple of Chaos",
+     "level": 38,
+     "kind": "main"
+    },
+    {
+     "id": "G3_2_2",
+     "steps": [
+      {
+       "id": "a3-10",
+       "tag": "story",
+       "text": "Activate The Matlan Waterways",
+       "quest": "Legacy of the Vaal"
+      }
+     ],
+     "name": "The Matlan Waterways",
+     "level": 39,
+     "kind": "main"
+    },
+    {
+     "id": "G3_7",
+     "steps": [
+      {
+       "id": "a3-25",
+       "tag": "opt",
+       "text": "Kill Ignagduk",
+       "quest": "Tribal Vengeance",
+       "reward": "+30 Spirit",
+       "star": true
+      },
+      {
+       "id": "a3-26",
+       "tag": "opt",
+       "text": "Get Ignagduk's Ghastly Spear",
+       "quest": "Tribal Vengeance",
+       "reward": "Thawing Charm"
+      }
+     ],
+     "name": "The Azak Bog",
+     "level": 40,
+     "kind": "main"
+    },
+    {
+     "id": "G3_8",
+     "steps": [
+      {
+       "id": "a3-19",
+       "tag": "opt",
+       "text": "Summon Oswald",
+       "quest": "Treasures of Utzaal"
+      },
+      {
+       "id": "a3-20",
+       "tag": "opt",
+       "text": "Talk to Oswald",
+       "quest": "Treasures of Utzaal"
+      }
+     ],
+     "name": "The Drowned City",
+     "level": 40,
+     "kind": "main"
+    },
+    {
+     "id": "G3_9",
+     "steps": [
+      {
+       "id": "a3-21",
+       "tag": "opt",
+       "text": "Kill Mektul, the Forgemaster",
+       "quest": "Treasures of Utzaal"
+      },
+      {
+       "id": "a3-22",
+       "tag": "opt",
+       "text": "Get The Hammer of Kamasa",
+       "quest": "Treasures of Utzaal"
+      }
+     ],
+     "name": "The Molten Vault",
+     "level": 41,
+     "kind": "main"
+    },
+    {
+     "id": "G3_11",
+     "steps": [
+      {
+       "id": "a3-12",
+       "tag": "story",
+       "text": "Kill the Queen of Filth",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-13",
+       "tag": "story",
+       "text": "Get the Temple Door Idol",
+       "quest": "Legacy of the Vaal"
+      }
+     ],
+     "name": "Apex of Filth",
+     "level": 41,
+     "kind": "main"
+    },
+    {
+     "id": "G3_12",
+     "steps": [
+      {
+       "id": "a3-15",
+       "tag": "story",
+       "text": "Kill Ketzuli, High Priest of the Sun",
+       "quest": "Legacy of the Vaal"
+      },
+      {
+       "id": "a3-16",
+       "tag": "story",
+       "text": "Complete the Ritual",
+       "quest": "Legacy of the Vaal"
+      }
+     ],
+     "name": "Temple of Kopec",
+     "level": 42,
+     "kind": "main"
+    },
+    {
+     "id": "G3_14",
+     "steps": [
+      {
+       "id": "a3-17",
+       "tag": "story",
+       "text": "Kill Viper Napuatzi",
+       "quest": "Legacy of the Vaal"
+      }
+     ],
+     "name": "Utzaal",
+     "level": 43,
+     "kind": "main"
+    },
+    {
+     "id": "G3_15",
+     "steps": [],
+     "name": "Library of Kamasa",
+     "level": 43,
+     "kind": "main"
+    },
+    {
+     "id": "G3_16",
+     "steps": [
+      {
+       "id": "a3-18",
+       "tag": "story",
+       "text": "Rescue Alva",
+       "quest": "Legacy of the Vaal",
+       "reward": "Waystone (Tier 1)"
+      },
+      {
+       "id": "a3-44",
+       "tag": "opt",
+       "star": true,
+       "text": "Blood Sacrifice",
+       "reward": "2 weapon set points"
+      }
+     ],
+     "name": "Aggorat",
+     "level": 44,
+     "kind": "main"
+    },
+    {
+     "id": "G3_17",
+     "steps": [
+      {
+       "id": "a3-36",
+       "tag": "boss",
+       "text": "Kill Doryani, Royal Thaumaturge"
+      },
+      {
+       "id": "a3-37",
+       "tag": "boss",
+       "text": "Kill Doryani's Triumph"
+      }
+     ],
+     "name": "The Black Chambers",
+     "level": 45,
+     "kind": "main"
+    },
+    {
+     "id": "Conquerors_Carver",
+     "steps": [
+      {
+       "id": "a3-38",
+       "tag": "boss",
+       "text": "Kill Ixlitzi, the Blood Drinker"
+      },
+      {
+       "id": "a3-39",
+       "tag": "boss",
+       "text": "Kill Jikatzi, the Flesh Tearer"
+      }
+     ],
+     "name": "Azak Village",
+     "level": 38,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Picts_Ritual",
+     "steps": [
+      {
+       "id": "a3-40",
+       "tag": "boss",
+       "text": "Kill Rakkar, the Frozen Talon"
+      }
+     ],
+     "name": "Menacing Ritual Site",
+     "level": 40,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Picts_Village",
+     "steps": [
+      {
+       "id": "a3-41",
+       "tag": "boss",
+       "text": "Kill Lythara, the Wayward Spear"
+      }
+     ],
+     "name": "Foreboding Village",
+     "level": 44,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Picts_Village2",
+     "steps": [
+      {
+       "id": "a3-42",
+       "tag": "boss",
+       "text": "Kill Lythara, the Wayward Spear"
+      }
+     ],
+     "name": "Foreboding Village",
+     "level": 44,
+     "kind": "league"
+    }
+   ]
+  },
+  {
+   "act": 4,
+   "notes": [
+    "Act 4 choice rewards: take resistances; for the flask choice take life recovery first, mana later (all changeable any time)",
+    {
+     "id": "a4-ed",
+     "text": "Essence Drain: add Considered Casting (4 supports)"
+    },
+    {
+     "id": "a4-effigy",
+     "text": "Dark Effigy: swap Controlled Destruction for Poison I"
+    },
+    {
+     "id": "a4-bonestorm",
+     "text": "Bonestorm: Zenith II, Burgeon II, Considered Casting"
+    },
+    {
+     "id": "a4-curse",
+     "text": "Keep Blasphemy and Temporal Chains levelled or the curse stops landing"
+    },
+    {
+     "id": "a4-quest",
+     "text": "Quest rewards: resistances; take life flask recovery first, swap to mana later"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G4_town",
+     "steps": [
+      {
+       "id": "a4-1",
+       "tag": "story",
+       "text": "Talk to Doryani",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-2",
+       "tag": "story",
+       "text": "Talk to Alva",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-3",
+       "tag": "story",
+       "text": "Get the Boat Charter from Rog",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-4",
+       "tag": "story",
+       "text": "Talk to Makoru",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-24",
+       "tag": "story",
+       "text": "Bring the Verisium Ingots to Dannig",
+       "quest": "Dark Mists",
+       "after": "G4_2_2"
+      },
+      {
+       "id": "a4-25",
+       "tag": "story",
+       "text": "Get the Verisium Spikes from Dannig",
+       "quest": "Dark Mists",
+       "reward": "Verisium Spikes"
+      },
+      {
+       "id": "a4-26",
+       "tag": "opt",
+       "text": "Talk to Farrow",
+       "quest": "The Runeseeker"
+      },
+      {
+       "id": "a4-31",
+       "tag": "opt",
+       "text": "Use the Verisium Anvil",
+       "quest": "The Runeseeker",
+       "reward": "Verisium x300"
+      },
+      {
+       "id": "a4-45",
+       "tag": "league",
+       "text": "Talk to Varric in Kingsmarch",
+       "quest": "A Call to Arms"
+      }
+     ],
+     "name": "Kingsmarch",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G4_1_1",
+     "steps": [
+      {
+       "id": "a4-47",
+       "tag": "boss",
+       "text": "Kill The Blind Beast"
+      }
+     ],
+     "name": "Isle of Kin",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_2_1",
+     "steps": [
+      {
+       "id": "a4-19",
+       "tag": "story",
+       "text": "Talk to Makoru to travel to Kedge Bay",
+       "quest": "Dark Mists"
+      }
+     ],
+     "name": "Kedge Bay",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_3_1",
+     "steps": [
+      {
+       "id": "a4-16",
+       "tag": "opt",
+       "text": "Kill the Great White One",
+       "quest": "Tribal Medicine",
+       "reward": "+30% global armour, evasion and ES",
+       "star": true
+      },
+      {
+       "id": "a4-17",
+       "tag": "opt",
+       "text": "Get the Shark Fin",
+       "quest": "Tribal Medicine"
+      }
+     ],
+     "name": "Whakapanu Island",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_4_1",
+     "steps": [
+      {
+       "id": "a4-34",
+       "tag": "opt",
+       "text": "Complete the Tests of Mettle",
+       "quest": "Trial of the Ancestors"
+      }
+     ],
+     "name": "Eye of Hinekora",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_5_1",
+     "steps": [],
+     "name": "Abandoned Prison",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_7",
+     "steps": [
+      {
+       "id": "a4-11",
+       "tag": "story",
+       "text": "Kill the Scourge of the Skies",
+       "quest": "Shrike Island",
+       "reward": "Ruby Ring, Uncut Skill Gem Level 12"
+      }
+     ],
+     "name": "Shrike Island",
+     "level": 46,
+     "kind": "main"
+    },
+    {
+     "id": "G4_1_2",
+     "steps": [
+      {
+       "id": "a4-32",
+       "tag": "opt",
+       "text": "Free the Caged Elder",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-33",
+       "tag": "opt",
+       "text": "Talk to Matiki",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-46",
+       "tag": "story",
+       "text": "Kill Krutog",
+       "quest": "Land of the Kin"
+      }
+     ],
+     "name": "Volcanic Warrens",
+     "level": 47,
+     "kind": "main"
+    },
+    {
+     "id": "G4_2_2",
+     "steps": [
+      {
+       "id": "a4-20",
+       "tag": "story",
+       "text": "Summon Tujen",
+       "quest": "Dark Mists"
+      },
+      {
+       "id": "a4-21",
+       "tag": "story",
+       "text": "Talk to Tujen",
+       "quest": "Dark Mists"
+      },
+      {
+       "id": "a4-22",
+       "tag": "story",
+       "text": "Kill Captain Hartlin",
+       "quest": "Dark Mists",
+       "reward": "2 weapon set points",
+       "star": true
+      },
+      {
+       "id": "a4-23",
+       "tag": "story",
+       "text": "Get the Verisium Ingots",
+       "quest": "Dark Mists"
+      }
+     ],
+     "name": "Journey's End",
+     "level": 47,
+     "kind": "main"
+    },
+    {
+     "id": "G4_3_2",
+     "steps": [
+      {
+       "id": "a4-5",
+       "tag": "story",
+       "text": "Witness The Hooded One",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-12",
+       "tag": "opt",
+       "text": "Kill Diamora",
+       "quest": "Whakapanu Island",
+       "reward": "Uncut Skill Gem Level 12"
+      }
+     ],
+     "name": "Singing Caverns",
+     "level": 47,
+     "kind": "main"
+    },
+    {
+     "id": "G4_4_2",
+     "steps": [
+      {
+       "id": "a4-35",
+       "tag": "opt",
+       "text": "Kill Yama the White",
+       "quest": "Trial of the Ancestors",
+       "reward": "2 weapon set points",
+       "star": true
+      },
+      {
+       "id": "a4-36",
+       "tag": "opt",
+       "text": "Get the Silver Coin",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-38",
+       "tag": "opt",
+       "text": "Get a Silver Coin from Yama the White",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-41",
+       "tag": "opt",
+       "text": "Complete Tawhoa's Test",
+       "quest": "Tawhoa's Test"
+      },
+      {
+       "id": "a4-42",
+       "tag": "opt",
+       "text": "Get the Blank Tattoo",
+       "quest": "Tawhoa's Test",
+       "reward": "Dexterity Tattoo of Tawhoa"
+      },
+      {
+       "id": "a4-43",
+       "tag": "opt",
+       "text": "Complete Tasalio's Test",
+       "quest": "Tasalio's Test",
+       "reward": "Intelligence Tattoo of Tasalio"
+      },
+      {
+       "id": "a4-44",
+       "tag": "opt",
+       "text": "Complete Ngamahu's Test",
+       "quest": "Ngamahu's Test",
+       "reward": "Strength Tattoo of Ngamahu"
+      }
+     ],
+     "name": "Halls of the Dead",
+     "level": 47,
+     "kind": "main"
+    },
+    {
+     "id": "G4_5_2",
+     "steps": [
+      {
+       "id": "a4-13",
+       "tag": "opt",
+       "text": "Open the Fortified Door",
+       "quest": "Abandoned Prison"
+      },
+      {
+       "id": "a4-14",
+       "tag": "opt",
+       "text": "Kill the Prisoner",
+       "quest": "Abandoned Prison",
+       "reward": "Amber Amulet, Uncut Skill Gem Level 12"
+      }
+     ],
+     "name": "Solitary Confinement",
+     "level": 47,
+     "kind": "main"
+    },
+    {
+     "id": "G4_4_3",
+     "steps": [
+      {
+       "id": "a4-37",
+       "tag": "opt",
+       "text": "Talk to Navali",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-39",
+       "tag": "opt",
+       "text": "Talk to Navali for a Reward",
+       "quest": "Trial of the Ancestors"
+      },
+      {
+       "id": "a4-40",
+       "tag": "opt",
+       "text": "Get the Reward from Navali",
+       "quest": "Trial of the Ancestors",
+       "reward": "Tattoo of Hinekora"
+      }
+     ],
+     "name": "Trial of the Ancestors",
+     "level": 51,
+     "kind": "trial"
+    },
+    {
+     "id": "G4_8a",
+     "steps": [
+      {
+       "id": "a4-6",
+       "tag": "story",
+       "text": "Destroy the forcefield",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-7",
+       "tag": "story",
+       "text": "Kill Torvian, Hand of the Saviour",
+       "quest": "The Search"
+      }
+     ],
+     "name": "Arastas",
+     "level": 52,
+     "kind": "main"
+    },
+    {
+     "id": "G4_10",
+     "steps": [
+      {
+       "id": "a4-8",
+       "tag": "story",
+       "text": "Kill Benedictus, First Herald of Utopia",
+       "quest": "The Search"
+      },
+      {
+       "id": "a4-9",
+       "tag": "story",
+       "text": "Witness the Hooded One",
+       "quest": "The Search"
+      }
+     ],
+     "name": "The Excavation",
+     "level": 52,
+     "kind": "main"
+    },
+    {
+     "id": "G4_9_",
+     "steps": [],
+     "name": "Isle of Decay",
+     "level": 53,
+     "kind": "main"
+    },
+    {
+     "id": "G4_11_1a",
+     "steps": [
+      {
+       "id": "a4-ngakanu",
+       "tag": "build",
+       "text": "Ngakanu (end of Act 4): Greater Jeweller's Orb, use it on Essence Drain"
+      },
+      {
+       "id": "a4-15",
+       "tag": "opt",
+       "text": "Talk to Kaimana",
+       "quest": "Tribal Medicine"
+      },
+      {
+       "id": "a4-18",
+       "tag": "opt",
+       "text": "Get a Reward from Kaimana",
+       "quest": "Tribal Medicine",
+       "reward": "Kaom's Lesson"
+      }
+     ],
+     "name": "Ngakanu",
+     "level": 53,
+     "kind": "main"
+    },
+    {
+     "id": "G4_11_2",
+     "steps": [
+      {
+       "id": "a4-10",
+       "tag": "story",
+       "text": "Kill Tavakai",
+       "quest": "The Search",
+       "reward": "Boat Charter"
+      }
+     ],
+     "name": "Heart of the Tribe",
+     "level": 53,
+     "kind": "main"
+    },
+    {
+     "id": "G4_13",
+     "steps": [
+      {
+       "id": "a4-27",
+       "tag": "opt",
+       "text": "Summon Dannig",
+       "quest": "The Runeseeker"
+      },
+      {
+       "id": "a4-28",
+       "tag": "opt",
+       "text": "Talk to Dannig",
+       "quest": "The Runeseeker"
+      },
+      {
+       "id": "a4-29",
+       "tag": "opt",
+       "text": "Place the Explosives",
+       "quest": "The Runeseeker"
+      },
+      {
+       "id": "a4-30",
+       "tag": "opt",
+       "text": "Summon Farrow",
+       "quest": "The Runeseeker"
+      }
+     ],
+     "name": "Plunder's Point",
+     "level": 53,
+     "kind": "main"
+    },
+    {
+     "id": "G4_14",
+     "steps": [],
+     "name": "Brinerot Cove",
+     "level": 53,
+     "kind": "main"
+    },
+    {
+     "id": "Conquerors_GoblinCamp",
+     "steps": [
+      {
+       "id": "a4-48",
+       "tag": "boss",
+       "text": "Kill Gilgakire, the Sand Stalker"
+      }
+     ],
+     "name": "Kinfolk Bestiary",
+     "level": 47,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_LostMen_Ritual",
+     "steps": [
+      {
+       "id": "a4-49",
+       "tag": "boss",
+       "text": "Kill Tek Bor Gug, the Bonemancer"
+      }
+     ],
+     "name": "Lost Men Ritual Site",
+     "level": 47,
+     "kind": "league"
+    }
+   ]
+  },
+  {
+   "act": 5,
+   "notes": [
+    "Act 4 choice rewards: take resistances; for the flask choice take life recovery first, mana later (all changeable any time)",
+    "Journey's End, Captain Hartlin: 2 weapon set points",
+    "Whakapanu Island, Great White One: +30% global armour, evasion and ES",
+    "Halls of the Dead, Yama: 2 weapon set points",
+    {
+     "id": "a5-note",
+     "text": "The guide has no Act 5 section: keep the Act 4 setup and keep levelling gems"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G5_town",
+     "steps": [
+      {
+       "id": "a5-1",
+       "tag": "opt",
+       "text": "Talk to Elwynian",
+       "quest": "Restoring the Supply"
+      },
+      {
+       "id": "a5-3",
+       "tag": "opt",
+       "text": "Get the Reward from Elwynian",
+       "quest": "Restoring the Supply",
+       "after": "G5_3_1",
+       "reward": "Mysterious Vial"
+      },
+      {
+       "id": "a5-14",
+       "tag": "league",
+       "text": "Talk to Varric in The Hideaway",
+       "quest": "A Call to Arms"
+      }
+     ],
+     "name": "The Hideaway",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G5_1",
+     "steps": [
+      {
+       "id": "a5-15",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-16",
+       "tag": "story",
+       "text": "Free the Stranded Man",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-17",
+       "tag": "story",
+       "text": "Talk to Cedrus",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-18",
+       "tag": "story",
+       "text": "Kill Odyg, the Watch Sergeant",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Oriath Harbour",
+     "level": 54,
+     "kind": "main"
+    },
+    {
+     "id": "G5_2",
+     "steps": [
+      {
+       "id": "a5-38",
+       "tag": "boss",
+       "text": "Kill Ursea, Matron of the Slumborn"
+      }
+     ],
+     "name": "Slums of Theopolis",
+     "level": 54,
+     "kind": "main"
+    },
+    {
+     "id": "G5_3_1",
+     "steps": [
+      {
+       "id": "a5-2",
+       "tag": "opt",
+       "text": "Destroy the Roach Nests",
+       "quest": "Restoring the Supply"
+      },
+      {
+       "id": "a5-19",
+       "tag": "story",
+       "text": "Kill the Vermin Lord",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "The Cisterns",
+     "level": 55,
+     "kind": "main"
+    },
+    {
+     "id": "G5_5",
+     "steps": [
+      {
+       "id": "a5-4",
+       "tag": "opt",
+       "text": "Summon Cedrus",
+       "quest": "Dear Veronica"
+      },
+      {
+       "id": "a5-5",
+       "tag": "opt",
+       "text": "Talk to Cedrus",
+       "quest": "Dear Veronica"
+      },
+      {
+       "id": "a5-39",
+       "tag": "boss",
+       "text": "Kill The Profane Colossus"
+      }
+     ],
+     "name": "Plaza of Patrons",
+     "level": 55,
+     "kind": "main"
+    },
+    {
+     "id": "G5_6",
+     "steps": [
+      {
+       "id": "a5-6",
+       "tag": "opt",
+       "text": "Kill Thrax, Cyclops of Trarthus",
+       "quest": "Dear Veronica",
+       "reward": "2 weapon set points",
+       "star": true
+      },
+      {
+       "id": "a5-7",
+       "tag": "opt",
+       "text": "Get Veronica",
+       "quest": "Dear Veronica",
+       "reward": "Book of Specialisation"
+      }
+     ],
+     "name": "The Grand Arena",
+     "level": 56,
+     "kind": "main"
+    },
+    {
+     "id": "G5_7",
+     "steps": [
+      {
+       "id": "a5-20",
+       "tag": "story",
+       "text": "Summon Cedrus and Hooded One",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-21",
+       "tag": "story",
+       "text": "Talk to Innocence",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-40",
+       "tag": "boss",
+       "text": "Kill Phanos, Last Disciple of Auria"
+      }
+     ],
+     "name": "Eternal Pantheon",
+     "level": 56,
+     "kind": "main"
+    },
+    {
+     "id": "G5_8_1",
+     "steps": [
+      {
+       "id": "a5-41",
+       "tag": "boss",
+       "text": "Kill Caelus, Blighted Knight"
+      }
+     ],
+     "name": "The Hallowed Tombs",
+     "level": 56,
+     "kind": "main"
+    },
+    {
+     "id": "G5_9",
+     "steps": [],
+     "name": "Gardens of Cecilia",
+     "level": 57,
+     "kind": "main"
+    },
+    {
+     "id": "G5_10",
+     "steps": [
+      {
+       "id": "a5-22",
+       "tag": "story",
+       "text": "Summon Cedrus and Elwynian",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Fallen Estates",
+     "level": 57,
+     "kind": "main"
+    },
+    {
+     "id": "G5_8_2",
+     "steps": [
+      {
+       "id": "a5-10",
+       "tag": "opt",
+       "text": "Summon Elwynian",
+       "quest": "The Blighted"
+      },
+      {
+       "id": "a5-11",
+       "tag": "opt",
+       "text": "Talk to Elwynian",
+       "quest": "The Blighted"
+      },
+      {
+       "id": "a5-12",
+       "tag": "opt",
+       "text": "Kill the swarming Blighted monsters",
+       "quest": "The Blighted"
+      },
+      {
+       "id": "a5-13",
+       "tag": "opt",
+       "text": "Kill the Blighted Revulsion",
+       "quest": "The Blighted",
+       "reward": "Uncut Skill Gem Level 14"
+      },
+      {
+       "id": "a5-42",
+       "tag": "boss",
+       "text": "Kill Heart of the Blight"
+      },
+      {
+       "id": "a5-49",
+       "tag": "opt",
+       "star": true,
+       "text": "Source of the Blight",
+       "reward": "+40 Spirit"
+      }
+     ],
+     "name": "Blighted Crypt",
+     "level": 58,
+     "kind": "main"
+    },
+    {
+     "id": "G5_11",
+     "steps": [
+      {
+       "id": "a5-23",
+       "tag": "story",
+       "text": "Talk to Elwynian",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-24",
+       "tag": "story",
+       "text": "Place the Busts on the Plinths",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-25",
+       "tag": "story",
+       "text": "Kill Siro, the Tortured Beast",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Estate of the High Templar",
+     "level": 58,
+     "kind": "main"
+    },
+    {
+     "id": "G5_12",
+     "steps": [
+      {
+       "id": "a5-36",
+       "tag": "opt",
+       "text": "Talk to the Deranged Man",
+       "quest": "The Rat Eater"
+      },
+      {
+       "id": "a5-37",
+       "tag": "opt",
+       "text": "Talk to Rafe",
+       "quest": "The Rat Eater"
+      }
+     ],
+     "name": "The Undercroft",
+     "level": 58,
+     "kind": "main"
+    },
+    {
+     "id": "G5_4",
+     "steps": [
+      {
+       "id": "a5-8",
+       "tag": "opt",
+       "text": "Kill Armando, the Showman",
+       "quest": "Pleasure and Pain"
+      },
+      {
+       "id": "a5-9",
+       "tag": "opt",
+       "text": "Get the Book of Specialisation",
+       "quest": "Pleasure and Pain",
+       "reward": "Rogue's Marker x5"
+      },
+      {
+       "id": "a5-48",
+       "tag": "opt",
+       "star": true,
+       "text": "Theater of Flesh",
+       "reward": "2 weapon set points"
+      }
+     ],
+     "name": "Den of Pleasure",
+     "level": 59,
+     "kind": "main"
+    },
+    {
+     "id": "G5_13",
+     "steps": [
+      {
+       "id": "a5-26",
+       "tag": "story",
+       "text": "Summon Cedrus",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-27",
+       "tag": "story",
+       "text": "Witness the Choosing Ceremony",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-28",
+       "tag": "story",
+       "text": "Talk to Essie",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-29",
+       "tag": "story",
+       "text": "Kill Paulius, Protector of the Nine",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Cradle of the Nine",
+     "level": 59,
+     "kind": "main"
+    },
+    {
+     "id": "G5_14",
+     "steps": [
+      {
+       "id": "a5-30",
+       "tag": "story",
+       "text": "Kill Nero, Pontifex of Utopia",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "The Procession Hall",
+     "level": 59,
+     "kind": "main"
+    },
+    {
+     "id": "G5_15",
+     "steps": [
+      {
+       "id": "a5-31",
+       "tag": "story",
+       "text": "Witness Lumerius' Speech",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-32",
+       "tag": "story",
+       "text": "Kill Magnus, Gavel of the Saviour",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-33",
+       "tag": "story",
+       "text": "Open the Sea Gate",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Noble Terraces",
+     "level": 60,
+     "kind": "main"
+    },
+    {
+     "id": "G5_16",
+     "steps": [
+      {
+       "id": "a5-34",
+       "tag": "story",
+       "text": "Kill Lumerius, the Saviour",
+       "quest": "The Siege of Oriath"
+      },
+      {
+       "id": "a5-35",
+       "tag": "story",
+       "text": "Witness Oriana and the Beast",
+       "quest": "The Siege of Oriath"
+      }
+     ],
+     "name": "Square of the Saviour",
+     "level": 60,
+     "kind": "main"
+    },
+    {
+     "id": "Conquerors_QuarryCamp",
+     "steps": [
+      {
+       "id": "a5-45",
+       "tag": "boss",
+       "text": "Kill Valen, the Dread Carnifex"
+      }
+     ],
+     "name": "Enslavement Quarry",
+     "level": 55,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Lighthouse",
+     "steps": [
+      {
+       "id": "a5-43",
+       "tag": "boss",
+       "text": "Kill Pruvius, the Unbroken"
+      }
+     ],
+     "name": "Twilight Watchtower",
+     "level": 57,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Lighthouse2",
+     "steps": [
+      {
+       "id": "a5-44",
+       "tag": "boss",
+       "text": "Kill Pruvius, the Unbroken"
+      }
+     ],
+     "name": "Twilight Watchtower",
+     "level": 60,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Temples",
+     "steps": [
+      {
+       "id": "a5-46",
+       "tag": "boss",
+       "text": "Kill Kyros, the Ruptured"
+      }
+     ],
+     "name": "Heretical Temple",
+     "level": 60,
+     "kind": "league"
+    },
+    {
+     "id": "Conquerors_Docks",
+     "steps": [
+      {
+       "id": "a5-47",
+       "tag": "boss",
+       "text": "Kill Pruvius, the Unbroken"
+      }
+     ],
+     "name": "Twilight Watchtower",
+     "level": 60,
+     "kind": "league"
+    }
+   ]
+  },
+  {
+   "act": 6,
+   "notes": [
+    "Act 4 choice rewards: take resistances; for the flask choice take life recovery first, mana later (all changeable any time)",
+    "Journey's End, Captain Hartlin: 2 weapon set points",
+    "Whakapanu Island, Great White One: +30% global armour, evasion and ES",
+    "Halls of the Dead, Yama: 2 weapon set points",
+    {
+     "id": "a6-note",
+     "text": "Same setup; push energy shield and resistances before maps"
+    },
+    {
+     "id": "a6-asc",
+     "text": "Later ascendancy: Whispers of Doom, then Eldritch Empowerment only once you can pay its ES cost, then Crystalline Phylactery"
+    }
+   ],
+   "zones": [
+    {
+     "id": "G6_town",
+     "steps": [
+      {
+       "id": "a6-13",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "The Edge of Oblivion"
+      }
+     ],
+     "name": "All That Remains",
+     "level": null,
+     "kind": "town"
+    },
+    {
+     "id": "G6_1",
+     "steps": [],
+     "name": "Corrupted Expanse",
+     "level": 61,
+     "kind": "main"
+    },
+    {
+     "id": "G6_2",
+     "steps": [
+      {
+       "id": "a6-1",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Saving the Sekhema"
+      },
+      {
+       "id": "a6-2",
+       "tag": "story",
+       "text": "Kill Asala, the Divine Sekhema",
+       "quest": "Saving the Sekhema"
+      },
+      {
+       "id": "a6-3",
+       "tag": "story",
+       "text": "Open the Cocoon",
+       "quest": "Saving the Sekhema"
+      },
+      {
+       "id": "a6-4",
+       "tag": "story",
+       "text": "Talk to Asala",
+       "quest": "Saving the Sekhema"
+      }
+     ],
+     "name": "Asala's Dream",
+     "level": 61,
+     "kind": "main"
+    },
+    {
+     "id": "G6_3",
+     "steps": [
+      {
+       "id": "a6-5",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Saving the Thaumaturge"
+      },
+      {
+       "id": "a6-6",
+       "tag": "story",
+       "text": "Kill Doryani, the Prodigium",
+       "quest": "Saving the Thaumaturge"
+      },
+      {
+       "id": "a6-7",
+       "tag": "story",
+       "text": "Open the Cocoon",
+       "quest": "Saving the Thaumaturge"
+      },
+      {
+       "id": "a6-8",
+       "tag": "story",
+       "text": "Talk to Doryani",
+       "quest": "Saving the Thaumaturge"
+      }
+     ],
+     "name": "Doryani's Dream",
+     "level": 61,
+     "kind": "main"
+    },
+    {
+     "id": "G6_4",
+     "steps": [
+      {
+       "id": "a6-9",
+       "tag": "story",
+       "text": "Talk to the Hooded One",
+       "quest": "Saving the Chieftain"
+      },
+      {
+       "id": "a6-10",
+       "tag": "story",
+       "text": "Kill Tavakai, the Ngakuramakoi",
+       "quest": "Saving the Chieftain"
+      },
+      {
+       "id": "a6-11",
+       "tag": "story",
+       "text": "Open the Cocoon",
+       "quest": "Saving the Chieftain"
+      },
+      {
+       "id": "a6-12",
+       "tag": "story",
+       "text": "Talk to Tavakai",
+       "quest": "Saving the Chieftain"
+      }
+     ],
+     "name": "Tavakai's Dream",
+     "level": 61,
+     "kind": "main"
+    },
+    {
+     "id": "G6_5",
+     "steps": [
+      {
+       "id": "a6-14",
+       "tag": "story",
+       "text": "Talk to Oriana",
+       "quest": "The Edge of Oblivion"
+      },
+      {
+       "id": "a6-15",
+       "tag": "story",
+       "text": "Kill Oriana, the Fractured",
+       "quest": "The Edge of Oblivion"
+      },
+      {
+       "id": "a6-19",
+       "tag": "opt",
+       "star": true,
+       "text": "Church of the Fractured",
+       "reward": "2 weapon set points"
+      }
+     ],
+     "name": "Oriana's Dream",
+     "level": 63,
+     "kind": "main"
+    },
+    {
+     "id": "G6_6_1",
+     "steps": [],
+     "name": "Domain of the Beast",
+     "level": 64,
+     "kind": "main"
+    },
+    {
+     "id": "G6_6_2",
+     "steps": [
+      {
+       "id": "a6-16",
+       "tag": "story",
+       "text": "Kill the Beast",
+       "quest": "The Edge of Oblivion"
+      },
+      {
+       "id": "a6-17",
+       "tag": "story",
+       "text": "Witness the Hooded One",
+       "quest": "The Edge of Oblivion"
+      },
+      {
+       "id": "a6-18",
+       "tag": "story",
+       "text": "Talk to Doryani",
+       "quest": "The Edge of Oblivion"
+      }
+     ],
+     "name": "Nexus of Nightmare",
+     "level": 64,
+     "kind": "main"
+    }
+   ]
+  }
+ ],
+ "signals": [
+  {
+   "say": "Mortimer: Well done! Please come inside.",
+   "id": "a1-miller",
+   "zone": "G1_1"
+  },
+  {
+   "say": "Varric: Now... open this damn thing, will you?",
+   "id": "a1-caravan",
+   "zone": "G1_2"
+  },
+  {
+   "say": "Una: I'll wait here. The old magicks will protect me.",
+   "id": "a1-una",
+   "zone": "G1_4"
+  },
+  {
+   "say": "Una: The old magicks still thrive! The way is open. Please, hurry.",
+   "id": "a1-roots",
+   "zone": "G1_6"
+  },
+  {
+   "say": "Lachlann the Lost: Quickly! My family has been abducted!",
+   "id": "a1-lachlann-meet",
+   "zone": "G1_7"
+  },
+  {
+   "say": "Lachlann the Lost: At last! It's open! Praise the First Ones!",
+   "id": "a1-gate",
+   "zone": "G1_7"
+  },
+  {
+   "say": "Lachlann of Endless Lament: Together... at last...",
+   "id": "a1-lachlann",
+   "zone": "G1_7"
+  },
+  {
+   "say": "Delwyn: That were a good hunt!",
+   "id": "a1-hunt",
+   "zone": "G1_11"
+  },
+  {
+   "say": "The King in the Mists: We will meet again...",
+   "id": "a1-king",
+   "zone": "G1_12"
+  },
+  {
+   "say": "Varric: Let's meet back in Clearfell.",
+   "id": "a1-l-outpost",
+   "zone": "Conquerors_ForestCamp"
+  }
+ ]
+}

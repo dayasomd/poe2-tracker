@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Price check</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;padding:10px 12px;background:#0e1411;color:#ebe4d2;font:14px/1.35 "Segoe UI",system-ui,sans-serif;border:2px solid #d9a441;height:100vh;overflow:hidden}
+  .x{position:absolute;top:4px;right:8px;background:none;border:0;color:#a9b3a6;font-size:18px;cursor:pointer}
+  h1{margin:0 22px 2px 0;font:700 16px Georgia,serif;color:#f0c060;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .base{color:#a9b3a6;font-size:12px}
+  .big{font-size:20px;font-weight:700;color:#8fdc5f;margin:6px 0}
+  .err{color:#ff8a7e;font-weight:600;margin:8px 0}
+  table{width:100%;border-collapse:collapse;font-size:13px}
+  td{padding:2px 4px;border-top:1px solid #2a3a31;vertical-align:top}
+  td.p{white-space:nowrap;font-weight:600}
+  td.m{color:#a9b3a6;font-size:12px;max-width:220px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .dim{color:#a9b3a6;font-size:12px;margin-top:4px}
+</style>
+</head>
+<body>
+<button class="x" title="Close" onclick="window.close()">×</button>
+<div id="out"><h1>Checking prices…</h1><div class="dim">Asking the trade site. A few seconds.</div></div>
+<script>
+'use strict';
+const since = +new URLSearchParams(location.search).get('since') || 0;
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const ex = v => v === null || v === undefined ? '' : (v >= 10 ? Math.round(v) : v >= 1 ? v.toFixed(1) : v.toFixed(2)) + ' ex';
+function render(r, rates) {
+  const it = r.item || {};
+  const chaos = rates && rates.chaos;
+  const asChaos = v => chaos && v !== undefined ? ` (≈ ${(v / chaos).toFixed(v / chaos >= 10 ? 0 : 1)} chaos)` : '';
+  let h = `<h1>${esc(it.name || it.base)}</h1><div class="base">${esc(it.name ? it.base : '')} ${esc(it.rarity || '')}</div>`;
+  if (it.rarity === 'Currency') {
+    h += r.cheapestEx !== undefined ? `<div class="big">≈ ${ex(r.cheapestEx)}${asChaos(r.cheapestEx)}</div><div class="dim">${r.each ? 'Each: ' + ex(r.each) + '. ' : ''}From poe.ninja exchange rates.</div>` : '<div class="err">No price data for this currency.</div>';
+  } else if (r.error) h += `<div class="err">${esc(r.error)}</div>`;
+  else if (!r.listings.length) h += '<div class="err">No listings found.</div>';
+  else {
+    h += `<div class="big">Cheapest similar: ${esc(r.listings[0].amount)} ${esc(r.listings[0].currency)}${r.listings[0].ex !== null ? ' ≈ ' + ex(r.listings[0].ex) : ''}</div>`;
+    h += '<table>' + r.listings.slice(0, 5).map(l => `<tr><td class="p">${esc(l.amount)} ${esc(l.currency)}${l.ex !== null ? `<br><span class="dim">${ex(l.ex)}</span>` : ''}</td><td class="m" title="${esc(l.mods.join('\n'))}">${esc(l.name)} ${esc(l.base)}<br>${esc(l.mods.slice(0, 2).join(' / '))}</td></tr>`).join('') + '</table>';
+    h += `<div class="dim">${r.total} similar listed.</div>`;
+  }
+  if (r.searched && r.searched.length) h += `<div class="dim">Searched on: ${esc(r.searched.join(', '))}</div>`;
+  document.getElementById('out').innerHTML = h;
+}
+const es = new EventSource('/events');
+es.onmessage = e => {
+  const s = JSON.parse(e.data), p = s.prices || {}, r = (p.recent || []).find(x => x.id === since);
+  if (r) render(r, p.rates);
+};
+</script>
+</body>
+</html>

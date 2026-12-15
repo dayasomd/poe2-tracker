@@ -1,0 +1,207 @@
+{
+  "id": "crafting-basics",
+  "title": "Crafting basics (PoE2 1.0)",
+  "source": "Written by ChatGPT, spot-checked by Claude on 2026-12-11 (Jeweller sockets, Fracturing Orb, Essence of Enhancement, waystone levels confirmed on poe2db). Sources: https://pathofexile2.com/community/post/683 , https://guidesofexile.com/poe2/patch-notes-1-0 , https://poe2db.tw/us/Currency , https://poe2db.tw/us/Minimum_Modifier_Level , https://www.poe2wiki.net/wiki/Item_level , https://poe2db.tw/us/Modifiers , https://poe2db.tw/us/Essence , https://poe2db.tw/us/Lesser_Essence_of_Sorcery , https://poe2db.tw/us/Essence_of_Enhancement , https://poe2db.tw/us/Omen , https://poe2db.tw/us/Abyss , https://poe2db.tw/us/Body_Armours_int , https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+  "sections": [
+    {
+      "heading": "Read the item first",
+      "steps": [
+        {
+          "id": "read-item-level",
+          "text": "Hold Alt over the item to see its item level.",
+          "why": "Item level gates which mod tiers can roll. The equip requirement tells you when you can wear it."
+        },
+        {
+          "id": "check-mod-tier",
+          "text": "Look up your target mod on the exact base type.",
+          "why": "Each tier has its own roll range and minimum item level. A high enough item level makes the tier eligible."
+        },
+        {
+          "id": "check-affix-space",
+          "text": "Check the item's prefixes and suffixes before crafting.",
+          "why": "An added mod needs room on its own side."
+        }
+      ]
+    },
+    {
+      "heading": "Know what each orb does",
+      "steps": [
+        {
+          "id": "use-transmutation",
+          "text": "Use Transmutation to make a white item blue.",
+          "why": "It adds one random modifier."
+        },
+        {
+          "id": "use-augmentation",
+          "text": "Use Augmentation to add a modifier to a blue item.",
+          "why": "It fills the available prefix or suffix slot."
+        },
+        {
+          "id": "use-regal",
+          "text": "Use Regal to make a good blue item rare.",
+          "why": "It keeps the existing modifiers and adds one random modifier."
+        },
+        {
+          "id": "use-exalted",
+          "text": "Use Exalted to add a random modifier to a rare.",
+          "why": "The rare needs an open affix slot."
+        },
+        {
+          "id": "use-chaos",
+          "text": "Use Chaos only if you can risk losing a modifier.",
+          "why": "It removes one random eligible modifier from a rare and adds a random replacement."
+        },
+        {
+          "id": "use-alchemy",
+          "text": "Use Alchemy on an expendable white or blue base.",
+          "why": "It makes a rare with four random modifiers. Save your good blue rolls for Regal or a suitable Essence."
+        },
+        {
+          "id": "use-annulment",
+          "text": "Use Annulment only when you can afford a miss.",
+          "why": "It removes a random eligible modifier, which can be your best one."
+        },
+        {
+          "id": "use-divine",
+          "text": "Save Divine for rerolling values on valuable gear.",
+          "why": "It rerolls the numbers within existing modifier ranges."
+        },
+        {
+          "id": "use-vaal",
+          "text": "Vaal a finished item only if you have a backup.",
+          "why": "It corrupts the item with an unpredictable result and restricts further crafting."
+        },
+        {
+          "id": "check-orb-grade",
+          "text": "Read the minimum modifier level on Greater and Perfect orbs.",
+          "why": "The threshold depends on the orb and also limits which bases can accept it."
+        },
+        {
+          "id": "use-jewellers",
+          "text": "Use Jeweller's Orbs on the skill gem you want to expand.",
+          "why": "Lesser, Greater and Perfect set the gem to 3, 4 and 5 support sockets respectively. (checked on poe2db)"
+        }
+      ]
+    },
+    {
+      "heading": "Essences, Omens and Abyss",
+      "steps": [
+        {
+          "id": "use-basic-essence",
+          "text": "Use a Lesser, regular or Greater Essence on a good blue item.",
+          "why": "It upgrades the item to rare and adds the modifier listed for that gear type."
+        },
+        {
+          "id": "use-perfect-essence",
+          "text": "Check the removal risk before using a Perfect or Corrupted Essence.",
+          "why": "It removes a random eligible modifier from a rare and adds its guaranteed modifier."
+        },
+        {
+          "id": "use-omen",
+          "text": "Activate the matching Omen before using the named currency.",
+          "why": "For example, Dextral Erasure limits the Chaos Orb's removal to suffixes."
+        },
+        {
+          "id": "use-desecration-bone",
+          "text": "Use a matching Abyss bone on an eligible rare.",
+          "why": "UNVERIFIED (not found on poe2db currency page when checked): A Preserved Jawbone works on weapons and quivers. A Preserved Rib works on armour. Each adds an unrevealed Desecrated modifier."
+        },
+        {
+          "id": "reveal-desecration",
+          "text": "Reveal the modifier at the Well of Souls and pick an option.",
+          "why": "The Well lets you choose which revealed modifier to keep."
+        }
+      ]
+    },
+    {
+      "heading": "First craft for Essence Drain",
+      "steps": [
+        {
+          "id": "find-wand-base",
+          "text": "Check drops and vendors for a wand or staff you can equip.",
+          "why": "Start with a spare base and keep your current weapon while you roll."
+        },
+        {
+          "id": "roll-wand-levels",
+          "text": "Transmute a white base and check for Chaos or all-spell levels.",
+          "why": "Gem-level bonuses are prefixes in 1.0. The regular caps are +3 all-spell or +4 for a specific tag on wands, and +4 or +5 on staves."
+        },
+        {
+          "id": "augment-wand",
+          "text": "Augment a useful blue roll if it has room.",
+          "why": "Gem levels are the priority. Cast speed is a useful bonus. If the roll misses, try another base."
+        },
+        {
+          "id": "finish-wand",
+          "text": "Equip a clear upgrade or Regal it if you want another mod.",
+          "why": "Regal preserves the gem-level prefix. A compatible Lesser Essence of Sorcery is another upgrade path and adds more Spell Damage."
+        },
+        {
+          "id": "stop-wand",
+          "text": "Stop once the weapon gives you a clear upgrade.",
+          "why": "Keep Chaos, Annulment and Vaal away from the leveling weapon you rely on."
+        }
+      ]
+    },
+    {
+      "heading": "Cheap Energy Shield body armour",
+      "steps": [
+        {
+          "id": "find-es-base",
+          "text": "Pick a pure Energy Shield chest you can equip.",
+          "why": "Compare the displayed Energy Shield and check the Intelligence requirement."
+        },
+        {
+          "id": "roll-es-blue",
+          "text": "Start with a blue chest with flat Energy Shield or a needed resistance.",
+          "why": "Identify drops or use Transmutation and Augmentation on spare bases."
+        },
+        {
+          "id": "add-es-essence",
+          "text": "Apply Essence of Enhancement if the blue chest accepts it.",
+          "why": "It preserves the blue rolls and gives the rare a guaranteed increased-defences prefix. Upgrades magic to rare (checked on poe2db)."
+        },
+        {
+          "id": "finish-es-chest",
+          "text": "Compare total Energy Shield and resistances before equipping it.",
+          "why": "Use Armourer's Scraps for quality once you've picked a keeper. An Exalted Orb is optional if it has space."
+        }
+      ]
+    },
+    {
+      "heading": "Launch changes and when to buy",
+      "steps": [
+        {
+          "id": "check-launch-caster-mods",
+          "text": "Read the current caster prefixes before copying an older recipe.",
+          "why": "In 1.0, applicable spell and typed damage prefixes on wands, staves and foci grant more damage."
+        },
+        {
+          "id": "check-launch-fracture",
+          "text": "Check fracturable mods before using a Fracturing Orb.",
+          "why": "In 1.0 it needs a rare with at least four fracturable mods. Desecrated mods cannot be fractured."
+        },
+        {
+          "id": "check-launch-essence-omen",
+          "text": "Check the current tooltip before copying an Essence or Omen recipe.",
+          "why": "Essence of the Breach now fractures its maximum-quality bonus. The old Chaotic Waystone Omens no longer drop."
+        },
+        {
+          "id": "save-league-reforge",
+          "text": "Save Conquerors reforging materials for a spare item.",
+          "why": "League reforging replaces a modifier with a random fractured modifier that stays locked."
+        },
+        {
+          "id": "set-budget",
+          "text": "Price a ready-made upgrade on trade before spending.",
+          "why": "For a wand, filter for gem levels. For a chest, filter for total Energy Shield and the resistances you need."
+        },
+        {
+          "id": "buy-instead",
+          "text": "Buy the upgrade when another attempt reaches its trade price.",
+          "why": "Set the budget before you start and keep your equipped item until the replacement is ready."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "lich-campaign",
+  "title": "ED Contagion Lich: campaign",
+  "source": "Condensed from DEADRABB1T's [1.0] ED Contagion Lich League Starter on Mobalytics (read 2026-12-11): https://mobalytics.gg/poe-2/builds/chaos-dot-lich-starter-deadrabbit",
+  "sections": [
+    {
+      "heading": "Every act",
+      "steps": [
+        { "id": "vendor", "text": "Check vendors every level for +Chaos / +All Spell levels, movement speed boots, life, resistances", "why": "Vendor search: \"^\\+.*ills$|st spe|nt speed|um li\"" },
+        { "id": "gemlvl", "text": "Level Essence Drain first, always" },
+        { "id": "wither", "text": "Withered Wand? Cast its Chaos Bolt on bosses to stack Wither" }
+      ]
+    },
+    {
+      "heading": "Act 1",
+      "act": 1,
+      "steps": [
+        { "id": "a1-unearth", "text": "Unearth from the beach" },
+        { "id": "a1-contagion", "text": "Contagion from Renly's quest; support: Unleash" },
+        { "id": "a1-volcano", "text": "Volcano (lvl 1 gem, Clearfell campsite) for bosses" },
+        { "id": "a1-str", "text": "Take a Strength node or gear: Entangle and Volcano need Str" },
+        { "id": "a1-entangle", "text": "Entangle (lvl 2 gem, Red Vale league mechanic): clear with Contagion + Entangle" },
+        { "id": "a1-ed", "text": "Essence Drain (lvl 3 gem, Rust King): Swift Affliction I, Chain I" },
+        { "id": "a1-spirit", "text": "Spirit gem from Freythorn: Ravenous Swarm + Corrosion" },
+        { "id": "a1-bonestorm", "text": "Bonestorm (lvl 5 gem, Leitis quest): Burgeon I, Zenith I" },
+        { "id": "a1-magarea", "text": "Magnified Area I on Contagion" },
+        { "id": "a1-cold", "text": "Stack cold resistance before the Act 1 end boss" },
+        { "id": "a1-loot", "text": "League mechanic loot: Regal (Cemetery), amulet (Tomb of the Consort), lvl 5 gem (Manor Ramparts), Alchemy (Ogham Manor)" }
+      ]
+    },
+    {
+      "heading": "Act 2",
+      "act": 2,
+      "steps": [
+        { "id": "a2-asc", "text": "Ascend: Lich, take Soulless Form" },
+        { "id": "a2-support", "text": "Vastiri Outskirts camp: guaranteed lvl 2 support gem" },
+        { "id": "a2-jewel", "text": "Mastodon Badlands: Lesser Jeweller's Orb, use it on Bonestorm" },
+        { "id": "a2-ed", "text": "Essence Drain: Swift Affliction II, Chain II, Zenith I (weapon set 1)" },
+        { "id": "a2-bonestorm", "text": "Bonestorm: Zenith I, Burgeon I, Considered Casting (weapon set 2)" },
+        { "id": "a2-sets", "text": "Once you have all 8 weapon-set points: set 1 = chaos spells, set 2 = Bonestorm/Unearth" },
+        { "id": "a2-weapon", "text": "Look for +Chaos Spell wands/staves at Shambrin (Ardura Caravan) every level around 18-25", "why": "Item-level breakpoints come from the guide and were not re-checked against 1.0" },
+        { "id": "a2-res", "text": "Lightning resistance next" },
+        { "id": "a2-quest", "text": "Quest reward: charm charges gained" },
+        { "id": "a2-loot", "text": "League mechanic loot: Lesser Jeweller's (Buried Shrines), unique (Valley of the Titans)" }
+      ]
+    },
+    {
+      "heading": "Act 3",
+      "act": 3,
+      "steps": [
+        { "id": "a3-asc", "text": "Second ascension: Eternal Life" },
+        { "id": "a3-jewel", "text": "Sandswept Marsh camp: guaranteed Lesser Jeweller's Orb" },
+        { "id": "a3-effigy", "text": "At level 31 with a lvl 9 gem: Dark Effigy (Overabundance I, Urgent Totems I, Controlled Destruction)" },
+        { "id": "a3-despair", "text": "Despair: Heightened Curse, Decaying Hex" },
+        { "id": "a3-blas", "text": "Blasphemy from the Bog Witch, with Temporal Chains, Magnified Area II, Ritualistic Curse" },
+        { "id": "a3-contagion", "text": "Contagion: Unleash, Magnified Area II, Chaotic Freeze" },
+        { "id": "a3-ed", "text": "Essence Drain: Swift Affliction II, Zenith II, Chain II" },
+        { "id": "a3-quest", "text": "Quest reward: stun threshold" },
+        { "id": "a3-es", "text": "Start taking energy shield nodes (Melding, Heavy Buffer) once you have a few ES items" }
+      ]
+    },
+    {
+      "heading": "Act 4",
+      "act": 4,
+      "steps": [
+        { "id": "a4-ed", "text": "Essence Drain: add Considered Casting (4 supports)" },
+        { "id": "a4-effigy", "text": "Dark Effigy: swap Controlled Destruction for Poison I" },
+        { "id": "a4-bonestorm", "text": "Bonestorm: Zenith II, Burgeon II, Considered Casting" },
+        { "id": "a4-ngakanu", "text": "Ngakanu (end of Act 4): Greater Jeweller's Orb, use it on Essence Drain" },
+        { "id": "a4-curse", "text": "Keep Blasphemy and Temporal Chains levelled or the curse stops landing" },
+        { "id": "a4-quest", "text": "Quest rewards: resistances; take life flask recovery first, swap to mana later" }
+      ]
+    },
+    {
+      "heading": "Act 5",
+      "act": 5,
+      "steps": [
+        { "id": "a5-note", "text": "The guide has no Act 5 section: keep the Act 4 setup and keep levelling gems", "why": "Acts 5-6 are new in 1.0" }
+      ]
+    },
+    {
+      "heading": "Act 6",
+      "act": 6,
+      "steps": [
+        { "id": "a6-note", "text": "Same setup; push energy shield and resistances before maps" },
+        { "id": "a6-asc", "text": "Later ascendancy: Whispers of Doom, then Eldritch Empowerment only once you can pay its ES cost, then Crystalline Phylactery" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "poe2-tracker",
+  "productName": "PoE2 Tracker",
+  "version": "1.0.0",
+  "description": "Tracks your Path of Exile 2 campaign and map progress from the game log",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.js",
+    "build": "electron-packager . \"PoE2 Tracker\" --platform=win32 --arch=x64 --out=dist --overwrite --ignore=^/dist --ignore=^/data --ignore=^/test --ignore=CHATGPT-PROMPT.md --ignore=\"Start Tracker.bat\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.7.0"
+  }
+}
