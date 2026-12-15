@@ -1511,7 +1511,6 @@
     "35. Attribute",
     "36. Attribute",
     "Weapon set 1 (Essence Drain / Contagion set): Chaos Damage and Duration > Chaos Damage and Duration > Chaos Damage and Duration > Lingering Horror > Chaos Damage > Chaos Damage > Chaos Damage > Void",
-    "Weapon set 2 (Bonestorm set): Attribute > Physical Damage > Spell Impale Magnitude > Spell Impale Magnitude > Physical Damage > Cut to the Bone. The guide's other 2 set-2 nodes are shock/freeze nodes in 1.0, so they are left out: 2 weapon set 2 points spare.",
     "Left out: a jewel socket the guide lists that does not connect to this tree in 1.0."
    ],
    "quests": [
@@ -7111,22 +7110,6 @@
      "chaos18_",
      "chaos36"
     ],
-    "set2": [
-     61042,
-     37608,
-     53524,
-     32727,
-     12851,
-     32507
-    ],
-    "set2Ids": [
-     "attributes62",
-     "physical9",
-     "physical21",
-     "physical20",
-     "physical6",
-     "physical31"
-    ],
     "refund": [
      22314,
      45522,
@@ -7281,7 +7264,6 @@
     "44. Spell Damage and Cast Speed",
     "45. Spell Damage and Cast Speed",
     "Weapon set 1: Act 2's 8 nodes, then Chaos Damage > Chaos Damage > Chaos Damage > Chaos Damage > Dark Entries (notable: +1 to Level of all Chaos Skills)",
-    "Weapon set 2: same 6 as Act 2.",
     "Left out: the jewel socket the guide lists (it does not connect to this tree in 1.0).",
     "Once a few items have energy shield: Melding and Heavy Buffer"
    ],
@@ -14385,22 +14367,6 @@
      "chaos11",
      "chaos31"
     ],
-    "set2": [
-     61042,
-     37608,
-     53524,
-     32727,
-     12851,
-     32507
-    ],
-    "set2Ids": [
-     "attributes62",
-     "physical9",
-     "physical21",
-     "physical20",
-     "physical6",
-     "physical31"
-    ],
     "refund": [
      22314,
      45522,
@@ -14564,9 +14530,7 @@
     "57. Attribute",
     "58. Attribute",
     "Weapon set 1: Act 3's 13 nodes, then Chaos Damage > Withered Effect > Withered Effect > Wither Away (notable: 20% increased Withered Magnitude; Unwithered enemies are Withered for 8 seconds when they enter your Presence) > Chaos Damage > Chaos Damage > Chaos Damage > Pure Chaos (notable: Gain 11% of Damage as Extra Chaos Damage)",
-    "Weapon set 2: Act 3's 6 nodes, then Attribute > Attribute > Physical Damage > Spell Critical Damage > Spell Critical Damage > Spell Critical Damage > Shredding Force (notable: 10% increased Critical Damage Bonus for each Enemy you've Pinned in the past 8 seconds, up to 50%) > Ossification (notable: 25% increased Physical Damage; Gain 15% of Damage as Extra Physical Damage against Pinned Enemies) > Minion Life and Minion Revive Speed > Minion Revive Speed > Minion Revive Speed > Physical Damage > Madness in the Bones (notable: Gain 8% of Physical Damage as extra Chaos Damage)",
-    "The Mobalytics Act 4 tree drops steps 43-45 (Spell Damage and Cast Speed). Keeping them is fine; refund them later if you want 3 more points elsewhere.",
-    "Left out: 2 weapon-set-2 nodes the guide lists that do not connect to this tree in 1.0."
+    "The Mobalytics Act 4 tree drops steps 43-45 (Spell Damage and Cast Speed). Keeping them is fine; refund them later if you want 3 more points elsewhere."
    ],
    "quests": [
     "Act 4 choice rewards: take resistances; for the flask choice take life recovery first, mana later (all changeable any time)",
@@ -29462,48 +29426,6 @@
      "chaos27",
      "chaos30"
     ],
-    "set2": [
-     61042,
-     37608,
-     53524,
-     32727,
-     12851,
-     32507,
-     47168,
-     50104,
-     32745,
-     61179,
-     21245,
-     57178,
-     5284,
-     58183,
-     15358,
-     10320,
-     14548,
-     34520,
-     23738
-    ],
-    "set2Ids": [
-     "attributes62",
-     "physical9",
-     "physical21",
-     "physical20",
-     "physical6",
-     "physical31",
-     "intelligence52",
-     "intelligence51",
-     "physical14",
-     "physical18",
-     "physical15",
-     "physical17",
-     "physical34",
-     "physical35",
-     "minion_defence20",
-     "minion_defence18",
-     "minion_defence13",
-     "physical13",
-     "physical33"
-    ],
     "refund": [
      22314,
      45522,
@@ -29696,7 +29618,7 @@
     "101. Decay",
     "102. Decay",
     "103. Necrolyte (notable: Enemies you Kill inflict 20% of their Decay on another enemy within 3 metres)",
-    "Weapon sets 1 and 2: same as Act 4.",
+    "Weapon set 1: same as Act 4. Weapon set 2 is not used.",
     "Mobalytics no longer uses steps 43-45 (Spell Damage and Cast Speed) or step 7 (Attribute). Keep them, or refund them for points elsewhere."
    ],
    "quests": [],
@@ -44675,48 +44597,6 @@
      "chaos26",
      "chaos27",
      "chaos30"
-    ],
-    "set2": [
-     61042,
-     37608,
-     53524,
-     32727,
-     12851,
-     32507,
-     47168,
-     50104,
-     32745,
-     61179,
-     21245,
-     57178,
-     5284,
-     58183,
-     15358,
-     10320,
-     14548,
-     34520,
-     23738
-    ],
-    "set2Ids": [
-     "attributes62",
-     "physical9",
-     "physical21",
-     "physical20",
-     "physical6",
-     "physical31",
-     "intelligence52",
-     "intelligence51",
-     "physical14",
-     "physical18",
-     "physical15",
-     "physical17",
-     "physical34",
-     "physical35",
-     "minion_defence20",
-     "minion_defence18",
-     "minion_defence13",
-     "physical13",
-     "physical33"
     ]
    }
   }
