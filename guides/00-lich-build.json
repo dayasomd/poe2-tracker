@@ -1390,7 +1390,7 @@
    "acts": [
     2
    ],
-   "summary": "First ascendancy (Soulless Form). Essence Drain on weapon set 1, Bonestorm on set 2. Push weapon levels.",
+   "summary": "Essence Drain on weapon set 1, Bonestorm on set 2. Push weapon levels.",
    "skills": [
     {
      "name": "Essence Drain",
@@ -1484,9 +1484,6 @@
      "label": "Belt",
      "want": "Life, resistances"
     }
-   ],
-   "ascendancy": [
-    "Soulless Form (first ascendancy)"
    ],
    "passives": [
     "FIXED FOR 1.0 (checked against the game tree and your game log). The guide page labels some Witch nodes with old names (Entropy, Raw Destruction); in 1.0 those spots are elemental-infusion nodes that do nothing for chaos. This path skips them.",
@@ -7133,7 +7130,7 @@
    "acts": [
     3
    ],
-   "summary": "Second ascendancy (Eternal Life). Add Dark Effigy + Despair for bosses, Blasphemy + Temporal Chains. Start energy shield.",
+   "summary": "Ascendancy: Soulless Form, then Eternal Life. Add Dark Effigy + Despair for bosses, Blasphemy + Temporal Chains. Start energy shield.",
    "skills": [
     {
      "name": "Essence Drain",
@@ -7249,8 +7246,8 @@
     }
    ],
    "ascendancy": [
-    "Soulless Form (done)",
-    "Eternal Life (second ascendancy)"
+    "1st ascendancy: Life > Soulless Form",
+    "2nd ascendancy: Life > Eternal Life"
    ],
    "passives": [
     "Steps 1-36 = the Act 2 path. Then:",
@@ -14510,9 +14507,7 @@
     }
    ],
    "ascendancy": [
-    "Soulless Form",
-    "Eternal Life",
-    "Next: Whispers of Doom"
+    "Soulless Form and Eternal Life (done)"
    ],
    "passives": [
     "Steps 1-45 = the Act 3 path. Then:",
@@ -29564,11 +29559,10 @@
     }
    ],
    "ascendancy": [
-    "Soulless Form",
-    "Eternal Life",
-    "Whispers of Doom",
-    "Eldritch Empowerment: only once you can sustain its ES cost",
-    "Crystalline Phylactery"
+    "Soulless Form and Eternal Life (done)",
+    "3rd ascendancy: Energy Shield > Eldritch Empowerment (30% more Spell Damage when sacrificing Energy Shield)",
+    "4th ascendancy: Energy Shield > Crystalline Phylactery (socket a non-unique jewel in it)",
+    "Source: Mobalytics Early Endgame tree, which ranks Eldritch Empowerment first."
    ],
    "passives": [
     "Tree: Mobalytics \"Early Endgame\" (DEADRABB1T ED Contagion Lich).",
